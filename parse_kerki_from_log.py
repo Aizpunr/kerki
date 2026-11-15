@@ -10,7 +10,8 @@ Rules (kept aligned with project_kerki.md):
 - Warmup: first played round on each of the 3 unique maps (3 warmup rounds).
 - Aborted rounds (final LB has 0 finishers) are dropped.
 - Points v1 (<= #40): 1=100, 2=80, 3=70, 4-5=60, 6-9=50, 10-16=40, 17-24=35, 25+=30, DNF=0
-- Points v2 (>= #41): 150 125 110 100 92 85 79 73 68 63 59 55 52 49 46 44 42 40 38 37 36 35, 22nd+=35, DNF=20
+- Points v2 (#41-#45): 150 125 110 100 92 85 79 73 68 63 59 55 52 49 46 44 42 40 38 37 36 35, 22nd+=35, DNF=20
+- Points v3 (>= #46): same top 22, 23rd+=20, DNF=1
 - Finalist threshold: 750 points through #40, 1000 from #41 (capped; see POINTS_V1/V2).
   Mappers excluded from championship contention
   (they take points off the pool by occupying slots).
@@ -55,7 +56,7 @@ POINTS_V1 = {
 _V2_TOP = [150, 125, 110, 100, 92, 85, 79, 73, 68, 63, 59,
            55, 52, 49, 46, 44, 42, 40, 38, 37, 36, 35]
 POINTS_V2 = {
-    "name": "v2 (>= #41)",
+    "name": "v2 (#41-#45)",
     "threshold": 1000,
     "dnf": 20,
     "table": [(i, i, pts) for i, pts in enumerate(_V2_TOP, start=1)],
@@ -63,6 +64,18 @@ POINTS_V2 = {
     # v2 does NOT cap: the #42 final-round board shows Tommygaming on 1089 and
     # Victor on 1068, both still short of finalist because status flips only at
     # round change.
+    "cap_at_threshold": False,
+}
+
+# v3 from #46: the top 22 are unchanged, the tail was cut. Nobody announced it;
+# read off the in-game board during #46 and validated against it after rounds
+# 1, 2, 6, 7 and 9. The Top->Out overlay still prints Points: 1000, Winners: 5.
+POINTS_V3 = {
+    "name": "v3 (>= #46)",
+    "threshold": 1000,
+    "dnf": 1,           # rostered but no finish
+    "table": [(i, i, pts) for i, pts in enumerate(_V2_TOP, start=1)],
+    "floor": 20,        # 23rd finisher onward
     "cap_at_threshold": False,
 }
 
@@ -75,7 +88,9 @@ POINTS_V2 = {
 def points_system_for(kerki_id):
     if kerki_id < 41:
         return POINTS_V1
-    return POINTS_V2
+    if kerki_id < 46:
+        return POINTS_V2
+    return POINTS_V3
 
 def points_for_pos(pos, system):
     for lo, hi, pts in system["table"]:
@@ -244,6 +259,7 @@ def xlsx_target(kerki_id):
     if 31 <= kerki_id <= 35:  return ("Kerki Comp Results 31+.xlsx", "Kerki 31-35", kerki_id - 31)
     if 36 <= kerki_id <= 40:  return ("Kerki Comp Results 31+.xlsx", "Kerki 36-40", kerki_id - 36)
     if 41 <= kerki_id <= 45:  return ("Kerki Comp Results 31+.xlsx", "Kerki 41-45", kerki_id - 41)
+    if 46 <= kerki_id <= 50:  return ("Kerki Comp Results 31+.xlsx", "Kerki 46-50", kerki_id - 46)
     raise ValueError(f"No xlsx mapping for Kerki #{kerki_id} — add a row to xlsx_target()")
 
 OFFSETS = [1, 7, 13, 19, 25]  # 5 kerkis per tab, 6 cols each (3 data + 3 spacer)
@@ -265,7 +281,7 @@ def _close_lb(rnd, lb):
 
 
 def parse_log(log_path, target_kerki, restrict_date=None, extra_maps=(), drop_maps=(),
-              skip_rounds=()):
+              skip_rounds=(), drop_results=()):
     """Return (kerki_rounds, roster, logged_nums) for the given kerki id.
     `restrict_date`: 'YYYY-MM-DD' or None. If None, takes latest session containing the kerki.
     `extra_maps`: extra map-name substrings to match rounds whose in-game name
@@ -278,6 +294,7 @@ def parse_log(log_path, target_kerki, restrict_date=None, extra_maps=(), drop_ma
     extra_maps = [m.lower() for m in extra_maps if m]
     drop_maps = [m.lower() for m in drop_maps if m]
     skip_rounds = set(skip_rounds or ())
+    drop_results = set(drop_results or ())
     roster = {}        # sid -> name (latest seen)
     roster_names = {}  # sid -> {every name this sid wore} (catches mid-cup renames)
     rounds = []
@@ -383,6 +400,25 @@ def parse_log(log_path, target_kerki, restrict_date=None, extra_maps=(), drop_ma
         extra = result_sids.get((r["session"], r["num"]))
         if extra:
             r["roster"] |= extra
+
+    # --drop-results removes one player's time from one round's final board and
+    # moves everyone below up a place. For a finisher who left right at the end
+    # of a round: the game scored the round without them, but they are still on
+    # the last board this log saw before ROUND_ENDED. #46 r30: Quickracer10 was
+    # raw pos 1 at ROUND_ENDED here and gone 0.7s later (he quit on purpose);
+    # the game gave the round, and the third win, to RoundNzt. The player stays
+    # on the round roster.
+    for r in rounds:
+        gone = {sid for num, sid in drop_results if num == r["num"]}
+        if gone and r["last_lb"]:
+            kept = [e for e in sorted(r["last_lb"], key=lambda x: x["pos"])
+                    if e["sid"] not in gone]
+            if len(kept) == len(r["last_lb"]):
+                print(f"  WARN: --drop-results matched nobody in round {r['num']}: {sorted(gone)}",
+                      file=sys.stderr)
+            for i, e in enumerate(kept):
+                e["pos"] = i
+            r["last_lb"] = kept
 
     def is_kerki(r):
         ml = r["map"].lower()
@@ -730,6 +766,10 @@ def main():
     p.add_argument("--skip-rounds", default="",
                    help="Comma-separated in-game round numbers to DROP (a false start the "
                         "tournament replayed; the map name cannot distinguish them).")
+    p.add_argument("--drop-results", default="",
+                   help="Comma-separated <round>:<steamid> pairs. Removes that player's time "
+                        "from that round's final board (a finisher who left right at round end, "
+                        "whom the game scored the round without).")
     p.add_argument("--accept-names", action="store_true",
                    help="Trust the in-game names and skip Steam ID resolution. "
                         "Only for when the shared registry is known to be wrong.")
@@ -767,9 +807,16 @@ def main():
     skip_rounds = {int(x) for x in args.skip_rounds.replace(" ", "").split(",") if x}
     if skip_rounds:
         print(f"  skipped round numbers: {sorted(skip_rounds)}")
+    drop_results = set()
+    for tok in args.drop_results.replace(" ", "").split(","):
+        if tok:
+            rnum, _, dsid = tok.partition(":")
+            drop_results.add((int(rnum), dsid))
+    if drop_results:
+        print(f"  dropped results (round, sid): {sorted(drop_results)}")
     kerki_rounds, roster, logged_nums, roster_names = parse_log(
         args.log, args.kerki, restrict_date=args.date, extra_maps=extra_maps,
-        drop_maps=drop_maps, skip_rounds=skip_rounds)
+        drop_maps=drop_maps, skip_rounds=skip_rounds, drop_results=drop_results)
     if not kerki_rounds:
         print(f"  ERROR: no rounds tagged 'Kerki #{args.kerki}' found", file=sys.stderr)
         sys.exit(1)

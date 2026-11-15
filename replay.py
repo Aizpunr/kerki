@@ -34,6 +34,7 @@ FLAGS = {
     43: ["--no-warmup"],
     44: ["--no-warmup"],
     45: ["--no-warmup", "--exclude-maps", "Timed Variety P", "--skip-rounds", "7,8"],
+    46: ["--no-warmup", "--drop-results", "30:76561198149636594"],
 }
 
 # kerki.json's date is wrong for these; the log is the authority.
