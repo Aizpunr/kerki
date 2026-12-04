@@ -1047,7 +1047,7 @@
    ],
    "nuisances": [],
    "lobby_size": 43,
-   "sof": 83.99
+   "sof": 83.78
   },
   {
    "id": 35,
@@ -1096,7 +1096,7 @@
     "JobW"
    ],
    "lobby_size": 31,
-   "sof": 82.11
+   "sof": 81.89
   },
   {
    "id": 36,
@@ -1152,7 +1152,7 @@
     "PlusMicron"
    ],
    "lobby_size": 39,
-   "sof": 91.44
+   "sof": 91.21
   },
   {
    "id": 37,
@@ -1206,7 +1206,7 @@
     "bjenk4"
    ],
    "lobby_size": 36,
-   "sof": 82.06
+   "sof": 81.85
   },
   {
    "id": 38,
@@ -1260,7 +1260,7 @@
     "Shadynook"
    ],
    "lobby_size": 35,
-   "sof": 81.23
+   "sof": 81.02
   },
   {
    "id": 39,
@@ -1313,7 +1313,7 @@
     "brrryy"
    ],
    "lobby_size": 35,
-   "sof": 85.92
+   "sof": 85.7
   },
   {
    "id": 40,
@@ -1337,7 +1337,7 @@
    "others": [],
    "nuisances": [],
    "lobby_size": 11,
-   "sof": 82.44
+   "sof": 82.23
   },
   {
    "id": 41,
@@ -1389,7 +1389,7 @@
     "justMaki"
    ],
    "lobby_size": 35,
-   "sof": 75.76
+   "sof": 75.57
   },
   {
    "id": 42,
@@ -1441,7 +1441,7 @@
     "Shadynook"
    ],
    "lobby_size": 34,
-   "sof": 83.95
+   "sof": 83.73
   },
   {
    "id": 43,
@@ -1496,7 +1496,7 @@
     "brrryy"
    ],
    "lobby_size": 38,
-   "sof": 90.29
+   "sof": 90.06
   },
   {
    "id": 44,
@@ -1563,7 +1563,7 @@
     "Hellmet"
    ],
    "lobby_size": 49,
-   "sof": 82.33
+   "sof": 82.11
   },
   {
    "id": 45,
@@ -1617,7 +1617,7 @@
     "justMaki"
    ],
    "lobby_size": 38,
-   "sof": 82.64
+   "sof": 82.42
   },
   {
    "id": 46,
@@ -1669,7 +1669,7 @@
     "Lexer"
    ],
    "lobby_size": 35,
-   "sof": 84.42
+   "sof": 84.2
   },
   {
    "id": 47,
@@ -1717,7 +1717,8 @@
     "justMaki",
     "JobW"
    ],
-   "lobby_size": 32
+   "lobby_size": 32,
+   "sof": 94.47
   }
  ],
  "players": [
