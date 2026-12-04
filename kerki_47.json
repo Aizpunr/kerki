@@ -1,0 +1,378 @@
+{
+  "kerki": 47,
+  "header": "Kerki Comp #47 - Maps by JobW, agix, kentback",
+  "rotation": [
+    "Kerki #47 - the 1957 broccoli massacre",
+    "Kerki #47 - This map is I'm popsicle",
+    "Kerki #47 - Trollmannsforbrenning"
+  ],
+  "warmup_round_keys": [],
+  "scoring_rounds_count": 17,
+  "winners": [
+    {
+      "rank": 1,
+      "sid": "76561199024808939",
+      "name": "Kernkob",
+      "won_scoring_round": 9,
+      "qualified_scoring_round": 8,
+      "map": "Kerki #47 - Trollmannsforbrenning",
+      "time": "40.350"
+    },
+    {
+      "rank": 2,
+      "sid": "76561199448462477",
+      "name": "microways",
+      "won_scoring_round": 12,
+      "qualified_scoring_round": 11,
+      "map": "Kerki #47 - Trollmannsforbrenning",
+      "time": "40.391"
+    },
+    {
+      "rank": 3,
+      "sid": "76561198152852852",
+      "name": "JakeAdjacent",
+      "won_scoring_round": 13,
+      "qualified_scoring_round": 11,
+      "map": "Kerki #47 - the 1957 broccoli massacre",
+      "time": "33.602"
+    },
+    {
+      "rank": 4,
+      "sid": "76561199126724675",
+      "name": "ZOMAN",
+      "won_scoring_round": 16,
+      "qualified_scoring_round": 15,
+      "map": "Kerki #47 - the 1957 broccoli massacre",
+      "time": "33.480"
+    },
+    {
+      "rank": 5,
+      "sid": "76561198896246339",
+      "name": "RoundNzt",
+      "won_scoring_round": 17,
+      "qualified_scoring_round": 14,
+      "map": "Kerki #47 - This map is I'm popsicle",
+      "time": "43.718"
+    }
+  ],
+  "finalists": [
+    {
+      "rank": 1,
+      "sid": "76561199733601754",
+      "name": "LKat",
+      "qualified_scoring_round": 11
+    },
+    {
+      "rank": 2,
+      "sid": "76561198877428244",
+      "name": "Sterben",
+      "qualified_scoring_round": 14
+    },
+    {
+      "rank": 3,
+      "sid": "76561198212710700",
+      "name": "Minkus",
+      "qualified_scoring_round": 14
+    },
+    {
+      "rank": 4,
+      "sid": "76561198851912263",
+      "name": "Lexer",
+      "qualified_scoring_round": 15
+    },
+    {
+      "rank": 5,
+      "sid": "76561199208124083",
+      "name": "rtube",
+      "qualified_scoring_round": 16
+    }
+  ],
+  "others": [
+    {
+      "rank": 1,
+      "sid": "76561199129302746",
+      "name": "brrryy",
+      "points": 1092,
+      "rounds_played": 17,
+      "finishes": 17
+    },
+    {
+      "rank": 2,
+      "sid": "76561198430273427",
+      "name": "Redstony",
+      "points": 1060,
+      "rounds_played": 17,
+      "finishes": 17
+    },
+    {
+      "rank": 3,
+      "sid": "76561199006040868",
+      "name": "Azalea",
+      "points": 906,
+      "rounds_played": 17,
+      "finishes": 15
+    },
+    {
+      "rank": 4,
+      "sid": "76561198428660617",
+      "name": "BB_Benji",
+      "points": 827,
+      "rounds_played": 17,
+      "finishes": 16
+    },
+    {
+      "rank": 5,
+      "sid": "76561198082490487",
+      "name": "M4rv",
+      "points": 716,
+      "rounds_played": 17,
+      "finishes": 16
+    },
+    {
+      "rank": 6,
+      "sid": "76561199380118922",
+      "name": "Victor",
+      "points": 677,
+      "rounds_played": 17,
+      "finishes": 12
+    },
+    {
+      "rank": 7,
+      "sid": "76561198126038296",
+      "name": "Noxitu",
+      "points": 649,
+      "rounds_played": 17,
+      "finishes": 15
+    },
+    {
+      "rank": 8,
+      "sid": "76561199186342067",
+      "name": "PlusMicron",
+      "points": 636,
+      "rounds_played": 17,
+      "finishes": 14
+    },
+    {
+      "rank": 9,
+      "sid": "76561198149636594",
+      "name": "Quickracer10",
+      "points": 593,
+      "rounds_played": 17,
+      "finishes": 8
+    },
+    {
+      "rank": 10,
+      "sid": "76561198091849339",
+      "name": "Hi Im Yolo",
+      "points": 577,
+      "rounds_played": 17,
+      "finishes": 12
+    },
+    {
+      "rank": 11,
+      "sid": "76561198879588467",
+      "name": "Mr Croc",
+      "points": 564,
+      "rounds_played": 17,
+      "finishes": 13
+    },
+    {
+      "rank": 12,
+      "sid": "76561198056113005",
+      "name": "Six",
+      "points": 509,
+      "rounds_played": 17,
+      "finishes": 13
+    },
+    {
+      "rank": 13,
+      "sid": "76561198357638671",
+      "name": "Murrl",
+      "points": 458,
+      "rounds_played": 17,
+      "finishes": 11
+    },
+    {
+      "rank": 14,
+      "sid": "76561198314320065",
+      "name": "DeeDeeNaNaNa",
+      "points": 440,
+      "rounds_played": 17,
+      "finishes": 12
+    },
+    {
+      "rank": 15,
+      "sid": "76561198846673916",
+      "name": "Matic_D",
+      "points": 424,
+      "rounds_played": 17,
+      "finishes": 11
+    },
+    {
+      "rank": 16,
+      "sid": "76561198010296962",
+      "name": "timesprout",
+      "points": 362,
+      "rounds_played": 17,
+      "finishes": 10
+    },
+    {
+      "rank": 17,
+      "sid": "76561198031919228",
+      "name": "Akane",
+      "points": 206,
+      "rounds_played": 16,
+      "finishes": 6
+    },
+    {
+      "rank": 18,
+      "sid": "76561199053404858",
+      "name": "Roader",
+      "points": 186,
+      "rounds_played": 17,
+      "finishes": 6
+    },
+    {
+      "rank": 19,
+      "sid": "76561198027169155",
+      "name": "DeiRex",
+      "points": 97,
+      "rounds_played": 17,
+      "finishes": 3
+    },
+    {
+      "rank": 20,
+      "sid": "76561198299114586",
+      "name": "gilgool",
+      "points": 90,
+      "rounds_played": 17,
+      "finishes": 4
+    },
+    {
+      "rank": 21,
+      "sid": "76561198103955123",
+      "name": "IronDragon111000",
+      "points": 65,
+      "rounds_played": 17,
+      "finishes": 2
+    },
+    {
+      "rank": 22,
+      "sid": "76561198758353504",
+      "name": "M4DSCOTSM4N",
+      "points": 60,
+      "rounds_played": 15,
+      "finishes": 3
+    }
+  ],
+  "nuisance": [
+    {
+      "sid": "76561198050792757",
+      "name": "justMaki",
+      "points": 1075,
+      "rounds_played": 17,
+      "finishes": 8
+    },
+    {
+      "sid": "76561198125435428",
+      "name": "JobW",
+      "points": 257,
+      "rounds_played": 17,
+      "finishes": 5
+    }
+  ],
+  "excluded": [
+    {
+      "sid": "76561198025387250",
+      "name": "kkincaid97",
+      "points": 0,
+      "rounds_played": 17,
+      "finishes": 0
+    },
+    {
+      "sid": "76561199591207758",
+      "name": "john.ibison",
+      "points": 0,
+      "rounds_played": 17,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198078697614",
+      "name": "EdVilone",
+      "points": 0,
+      "rounds_played": 17,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198256811489",
+      "name": "Joe Beidl",
+      "points": 0,
+      "rounds_played": 17,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198040861578",
+      "name": "wunderBarr",
+      "points": 0,
+      "rounds_played": 17,
+      "finishes": 0
+    },
+    {
+      "sid": "76561199282497311",
+      "name": "groovy",
+      "points": 0,
+      "rounds_played": 16,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198042160527",
+      "name": "1701_Enjoyer",
+      "points": 0,
+      "rounds_played": 10,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198017701700",
+      "name": "42Cliffside",
+      "points": 0,
+      "rounds_played": 9,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198030485624",
+      "name": "Hibbie",
+      "points": 0,
+      "rounds_played": 9,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198017646676",
+      "name": "Squarefish",
+      "points": 0,
+      "rounds_played": 8,
+      "finishes": 0
+    },
+    {
+      "sid": "76561199105833064",
+      "name": "Hagavi",
+      "points": 0,
+      "rounds_played": 5,
+      "finishes": 0
+    },
+    {
+      "sid": "76561198885870449",
+      "name": "flynnie91",
+      "points": 0,
+      "rounds_played": 4,
+      "finishes": 0
+    },
+    {
+      "sid": "76561197961191126",
+      "name": "alpa",
+      "points": 0,
+      "rounds_played": 3,
+      "finishes": 0
+    }
+  ],
+  "points_system": "read from the Top->Out results file"
+}

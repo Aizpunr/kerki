@@ -37,6 +37,12 @@ FLAGS = {
     46: ["--no-warmup", "--drop-results", "30:76561198149636594"],
 }
 
+# Cups with no livelog, read from the host's Top->Out results file instead
+# (parse_kerki_from_topout.py). cup -> archived file.
+TOPOUT = {
+    47: "logs/kerki_47_topoutresults.json",
+}
+
 # kerki.json's date is wrong for these; the log is the authority.
 DATE = {36: "2026-05-24"}
 
@@ -47,7 +53,7 @@ def iso(d):
 
 
 def main():
-    want = {int(a) for a in sys.argv[1:]} or set(FLAGS)
+    want = {int(a) for a in sys.argv[1:]} or (set(FLAGS) | set(TOPOUT))
     reg = json.load(open(os.path.join("..", "zeepkist cotd elo", "players.json"),
                          encoding="utf-8"))
     sid = {}
@@ -63,11 +69,17 @@ def main():
         p = pub[n]
         missing = [x for x in p["nuisances"] if x.lower() not in sid]
         mappers = ",".join(sid[x.lower()] for x in p["nuisances"] if x.lower() in sid)
-        cmd = [sys.executable, "parse_kerki_from_log.py", str(n),
-               "--log", f"logs/kerki_{n}.log",
-               "--date", DATE.get(n, iso(p["date"]))] + FLAGS[n]
-        if mappers:
-            cmd += ["--mappers", mappers]
+        if n in TOPOUT:
+            # The file carries its own nuisance flags; no --mappers needed.
+            cmd = [sys.executable, "parse_kerki_from_topout.py", str(n),
+                   "--file", TOPOUT[n], "--date", DATE.get(n, iso(p["date"]))]
+            missing = []
+        else:
+            cmd = [sys.executable, "parse_kerki_from_log.py", str(n),
+                   "--log", f"logs/kerki_{n}.log",
+                   "--date", DATE.get(n, iso(p["date"]))] + FLAGS[n]
+            if mappers:
+                cmd += ["--mappers", mappers]
         r = subprocess.run(cmd, capture_output=True, text=True,
                            encoding="utf-8", errors="replace")
         if r.returncode != 0:

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "total_kerkis": 46,
-  "total_players": 251,
-  "last_kerki": 46
+  "total_kerkis": 47,
+  "total_players": 252,
+  "last_kerki": 47
  },
  "kerkis": [
   {
@@ -1047,7 +1047,7 @@
    ],
    "nuisances": [],
    "lobby_size": 43,
-   "sof": 84.17
+   "sof": 83.99
   },
   {
    "id": 35,
@@ -1096,7 +1096,7 @@
     "JobW"
    ],
    "lobby_size": 31,
-   "sof": 82.28
+   "sof": 82.11
   },
   {
    "id": 36,
@@ -1152,7 +1152,7 @@
     "PlusMicron"
    ],
    "lobby_size": 39,
-   "sof": 91.66
+   "sof": 91.44
   },
   {
    "id": 37,
@@ -1206,7 +1206,7 @@
     "bjenk4"
    ],
    "lobby_size": 36,
-   "sof": 82.24
+   "sof": 82.06
   },
   {
    "id": 38,
@@ -1260,7 +1260,7 @@
     "Shadynook"
    ],
    "lobby_size": 35,
-   "sof": 81.41
+   "sof": 81.23
   },
   {
    "id": 39,
@@ -1313,7 +1313,7 @@
     "brrryy"
    ],
    "lobby_size": 35,
-   "sof": 86.11
+   "sof": 85.92
   },
   {
    "id": 40,
@@ -1337,7 +1337,7 @@
    "others": [],
    "nuisances": [],
    "lobby_size": 11,
-   "sof": 82.62
+   "sof": 82.44
   },
   {
    "id": 41,
@@ -1389,7 +1389,7 @@
     "justMaki"
    ],
    "lobby_size": 35,
-   "sof": 75.94
+   "sof": 75.76
   },
   {
    "id": 42,
@@ -1441,7 +1441,7 @@
     "Shadynook"
    ],
    "lobby_size": 34,
-   "sof": 84.15
+   "sof": 83.95
   },
   {
    "id": 43,
@@ -1496,7 +1496,7 @@
     "brrryy"
    ],
    "lobby_size": 38,
-   "sof": 90.5
+   "sof": 90.29
   },
   {
    "id": 44,
@@ -1563,7 +1563,7 @@
     "Hellmet"
    ],
    "lobby_size": 49,
-   "sof": 82.52
+   "sof": 82.33
   },
   {
    "id": 45,
@@ -1617,7 +1617,7 @@
     "justMaki"
    ],
    "lobby_size": 38,
-   "sof": 82.79
+   "sof": 82.64
   },
   {
    "id": 46,
@@ -1669,19 +1669,67 @@
     "Lexer"
    ],
    "lobby_size": 35,
-   "sof": 84.59
+   "sof": 84.42
+  },
+  {
+   "id": 47,
+   "date": "4/12/26",
+   "troll": false,
+   "winners": [
+    "Kernkob",
+    "microways",
+    "JakeAdjacent",
+    "ZOMAN",
+    "RoundNzt"
+   ],
+   "finalists": [
+    "LKat",
+    "Sterben",
+    "Minkus",
+    "Lexer",
+    "rtube"
+   ],
+   "others": [
+    "brrryy",
+    "Redstony",
+    "Azalea",
+    "BB_Benji",
+    "M4rv",
+    "Victor",
+    "Noxitu",
+    "PlusMicron",
+    "Quickracer10",
+    "Hi Im Yolo",
+    "Mr Croc",
+    "Six",
+    "Murrl",
+    "DeeDeeNaNaNa",
+    "Matic_D",
+    "timesprout",
+    "Akane",
+    "Roader",
+    "DeiRex",
+    "gilgool",
+    "IronDragon111000",
+    "M4DSCOTSM4N"
+   ],
+   "nuisances": [
+    "justMaki",
+    "JobW"
+   ],
+   "lobby_size": 32
   }
  ],
  "players": [
   {
    "name": "RoundNzt",
-   "apps": 35,
-   "wins": 32,
+   "apps": 36,
+   "wins": 33,
    "w1": 3,
    "w2": 9,
    "w3": 10,
    "w4": 6,
-   "w5": 4,
+   "w5": 5,
    "finalist": 3,
    "best": 1,
    "history": [
@@ -1824,6 +1872,10 @@
     {
      "k": 46,
      "result": "w3"
+    },
+    {
+     "k": 47,
+     "result": "w5"
     }
    ],
    "prev_history": [
@@ -1962,12 +2014,16 @@
     {
      "k": 45,
      "result": "w2"
+    },
+    {
+     "k": 46,
+     "result": "w3"
     }
    ]
   },
   {
    "name": "Quickracer10",
-   "apps": 37,
+   "apps": 38,
    "wins": 26,
    "w1": 5,
    "w2": 9,
@@ -2124,6 +2180,10 @@
     {
      "k": 46,
      "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
@@ -2270,17 +2330,21 @@
     {
      "k": 44,
      "result": "f"
+    },
+    {
+     "k": 46,
+     "result": "f"
     }
    ]
   },
   {
    "name": "ZOMAN",
-   "apps": 20,
-   "wins": 17,
+   "apps": 21,
+   "wins": 18,
    "w1": 10,
    "w2": 2,
    "w3": 2,
-   "w4": 2,
+   "w4": 3,
    "w5": 1,
    "finalist": 2,
    "best": 1,
@@ -2364,6 +2428,10 @@
     {
      "k": 46,
      "result": "w2"
+    },
+    {
+     "k": 47,
+     "result": "w4"
     }
    ],
    "prev_history": [
@@ -2442,6 +2510,10 @@
     {
      "k": 45,
      "result": "w1"
+    },
+    {
+     "k": 46,
+     "result": "w2"
     }
    ]
   },
@@ -2686,15 +2758,163 @@
    ]
   },
   {
+   "name": "Kernkob",
+   "apps": 17,
+   "wins": 15,
+   "w1": 12,
+   "w2": 2,
+   "w3": 0,
+   "w4": 0,
+   "w5": 1,
+   "finalist": 2,
+   "best": 1,
+   "history": [
+    {
+     "k": 3,
+     "result": "w1"
+    },
+    {
+     "k": 4,
+     "result": "w1"
+    },
+    {
+     "k": 7,
+     "result": "w5"
+    },
+    {
+     "k": 11,
+     "result": "w1"
+    },
+    {
+     "k": 21,
+     "result": "w1"
+    },
+    {
+     "k": 28,
+     "result": "w1"
+    },
+    {
+     "k": 31,
+     "result": "w1"
+    },
+    {
+     "k": 32,
+     "result": "w1"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "w2"
+    },
+    {
+     "k": 36,
+     "result": "w2"
+    },
+    {
+     "k": 38,
+     "result": "w1"
+    },
+    {
+     "k": 39,
+     "result": "w1"
+    },
+    {
+     "k": 40,
+     "result": "f"
+    },
+    {
+     "k": 42,
+     "result": "w1"
+    },
+    {
+     "k": 43,
+     "result": "w1"
+    },
+    {
+     "k": 47,
+     "result": "w1"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 3,
+     "result": "w1"
+    },
+    {
+     "k": 4,
+     "result": "w1"
+    },
+    {
+     "k": 7,
+     "result": "w5"
+    },
+    {
+     "k": 11,
+     "result": "w1"
+    },
+    {
+     "k": 21,
+     "result": "w1"
+    },
+    {
+     "k": 28,
+     "result": "w1"
+    },
+    {
+     "k": 31,
+     "result": "w1"
+    },
+    {
+     "k": 32,
+     "result": "w1"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "w2"
+    },
+    {
+     "k": 36,
+     "result": "w2"
+    },
+    {
+     "k": 38,
+     "result": "w1"
+    },
+    {
+     "k": 39,
+     "result": "w1"
+    },
+    {
+     "k": 40,
+     "result": "f"
+    },
+    {
+     "k": 42,
+     "result": "w1"
+    },
+    {
+     "k": 43,
+     "result": "w1"
+    }
+   ]
+  },
+  {
    "name": "Lexer",
-   "apps": 38,
+   "apps": 39,
    "wins": 14,
    "w1": 0,
    "w2": 3,
    "w3": 4,
    "w4": 5,
    "w5": 2,
-   "finalist": 18,
+   "finalist": 19,
    "best": 2,
    "history": [
     {
@@ -2848,6 +3068,10 @@
     {
      "k": 45,
      "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "f"
     }
    ],
    "prev_history": [
@@ -3006,150 +3230,6 @@
    ]
   },
   {
-   "name": "Kernkob",
-   "apps": 16,
-   "wins": 14,
-   "w1": 11,
-   "w2": 2,
-   "w3": 0,
-   "w4": 0,
-   "w5": 1,
-   "finalist": 2,
-   "best": 1,
-   "history": [
-    {
-     "k": 3,
-     "result": "w1"
-    },
-    {
-     "k": 4,
-     "result": "w1"
-    },
-    {
-     "k": 7,
-     "result": "w5"
-    },
-    {
-     "k": 11,
-     "result": "w1"
-    },
-    {
-     "k": 21,
-     "result": "w1"
-    },
-    {
-     "k": 28,
-     "result": "w1"
-    },
-    {
-     "k": 31,
-     "result": "w1"
-    },
-    {
-     "k": 32,
-     "result": "w1"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "w2"
-    },
-    {
-     "k": 36,
-     "result": "w2"
-    },
-    {
-     "k": 38,
-     "result": "w1"
-    },
-    {
-     "k": 39,
-     "result": "w1"
-    },
-    {
-     "k": 40,
-     "result": "f"
-    },
-    {
-     "k": 42,
-     "result": "w1"
-    },
-    {
-     "k": 43,
-     "result": "w1"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 3,
-     "result": "w1"
-    },
-    {
-     "k": 4,
-     "result": "w1"
-    },
-    {
-     "k": 7,
-     "result": "w5"
-    },
-    {
-     "k": 11,
-     "result": "w1"
-    },
-    {
-     "k": 21,
-     "result": "w1"
-    },
-    {
-     "k": 28,
-     "result": "w1"
-    },
-    {
-     "k": 31,
-     "result": "w1"
-    },
-    {
-     "k": 32,
-     "result": "w1"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "w2"
-    },
-    {
-     "k": 36,
-     "result": "w2"
-    },
-    {
-     "k": 38,
-     "result": "w1"
-    },
-    {
-     "k": 39,
-     "result": "w1"
-    },
-    {
-     "k": 40,
-     "result": "f"
-    },
-    {
-     "k": 42,
-     "result": "w1"
-    },
-    {
-     "k": 43,
-     "result": "w1"
-    }
-   ]
-  },
-  {
    "name": "Hydro",
    "apps": 14,
    "wins": 14,
@@ -3279,11 +3359,11 @@
   },
   {
    "name": "JakeAdjacent",
-   "apps": 17,
-   "wins": 12,
+   "apps": 18,
+   "wins": 13,
    "w1": 3,
    "w2": 5,
-   "w3": 1,
+   "w3": 2,
    "w4": 1,
    "w5": 2,
    "finalist": 5,
@@ -3356,6 +3436,10 @@
     {
      "k": 45,
      "result": "w5"
+    },
+    {
+     "k": 47,
+     "result": "w3"
     }
    ],
    "prev_history": [
@@ -3431,14 +3515,14 @@
   },
   {
    "name": "rtube",
-   "apps": 21,
+   "apps": 22,
    "wins": 9,
    "w1": 0,
    "w2": 0,
    "w3": 3,
    "w4": 2,
    "w5": 4,
-   "finalist": 6,
+   "finalist": 7,
    "best": 3,
    "history": [
     {
@@ -3524,6 +3608,10 @@
     {
      "k": 37,
      "result": "w3"
+    },
+    {
+     "k": 47,
+     "result": "f"
     }
    ],
    "prev_history": [
@@ -3743,14 +3831,14 @@
   },
   {
    "name": "Sterben",
-   "apps": 10,
+   "apps": 11,
    "wins": 6,
    "w1": 0,
    "w2": 0,
    "w3": 0,
    "w4": 2,
    "w5": 4,
-   "finalist": 3,
+   "finalist": 4,
    "best": 4,
    "history": [
     {
@@ -3792,6 +3880,10 @@
     {
      "k": 44,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "f"
     }
    ],
    "prev_history": [
@@ -4094,6 +4186,118 @@
     {
      "k": 45,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "microways",
+   "apps": 12,
+   "wins": 5,
+   "w1": 1,
+   "w2": 2,
+   "w3": 0,
+   "w4": 2,
+   "w5": 0,
+   "finalist": 7,
+   "best": 1,
+   "history": [
+    {
+     "k": 29,
+     "result": "f"
+    },
+    {
+     "k": 30,
+     "result": "w2"
+    },
+    {
+     "k": 31,
+     "result": "f"
+    },
+    {
+     "k": 32,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "w4"
+    },
+    {
+     "k": 36,
+     "result": "f"
+    },
+    {
+     "k": 37,
+     "result": "w1"
+    },
+    {
+     "k": 38,
+     "result": "f"
+    },
+    {
+     "k": 39,
+     "result": "f"
+    },
+    {
+     "k": 42,
+     "result": "w4"
+    },
+    {
+     "k": 43,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "w2"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 29,
+     "result": "f"
+    },
+    {
+     "k": 30,
+     "result": "w2"
+    },
+    {
+     "k": 31,
+     "result": "f"
+    },
+    {
+     "k": 32,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "w4"
+    },
+    {
+     "k": 36,
+     "result": "f"
+    },
+    {
+     "k": 37,
+     "result": "w1"
+    },
+    {
+     "k": 38,
+     "result": "f"
+    },
+    {
+     "k": 39,
+     "result": "f"
+    },
+    {
+     "k": 42,
+     "result": "w4"
+    },
+    {
+     "k": 43,
+     "result": "f"
     }
    ]
   },
@@ -4274,19 +4478,23 @@
     {
      "k": 45,
      "result": "w4"
+    },
+    {
+     "k": 46,
+     "result": "w4"
     }
    ]
   },
   {
    "name": "Minkus",
-   "apps": 12,
+   "apps": 13,
    "wins": 4,
    "w1": 0,
    "w2": 0,
    "w3": 1,
    "w4": 0,
    "w5": 3,
-   "finalist": 6,
+   "finalist": 7,
    "best": 3,
    "history": [
     {
@@ -4336,6 +4544,10 @@
     {
      "k": 46,
      "result": "w5"
+    },
+    {
+     "k": 47,
+     "result": "f"
     }
    ],
    "prev_history": [
@@ -4382,110 +4594,10 @@
     {
      "k": 45,
      "result": "w3"
-    }
-   ]
-  },
-  {
-   "name": "microways",
-   "apps": 11,
-   "wins": 4,
-   "w1": 1,
-   "w2": 1,
-   "w3": 0,
-   "w4": 2,
-   "w5": 0,
-   "finalist": 7,
-   "best": 1,
-   "history": [
-    {
-     "k": 29,
-     "result": "f"
     },
     {
-     "k": 30,
-     "result": "w2"
-    },
-    {
-     "k": 31,
-     "result": "f"
-    },
-    {
-     "k": 32,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "w4"
-    },
-    {
-     "k": 36,
-     "result": "f"
-    },
-    {
-     "k": 37,
-     "result": "w1"
-    },
-    {
-     "k": 38,
-     "result": "f"
-    },
-    {
-     "k": 39,
-     "result": "f"
-    },
-    {
-     "k": 42,
-     "result": "w4"
-    },
-    {
-     "k": 43,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 29,
-     "result": "f"
-    },
-    {
-     "k": 30,
-     "result": "w2"
-    },
-    {
-     "k": 31,
-     "result": "f"
-    },
-    {
-     "k": 32,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "w4"
-    },
-    {
-     "k": 36,
-     "result": "f"
-    },
-    {
-     "k": 37,
-     "result": "w1"
-    },
-    {
-     "k": 38,
-     "result": "f"
-    },
-    {
-     "k": 39,
-     "result": "f"
-    },
-    {
-     "k": 42,
-     "result": "w4"
-    },
-    {
-     "k": 43,
-     "result": "f"
+     "k": 46,
+     "result": "w5"
     }
    ]
   },
@@ -4529,6 +4641,10 @@
     },
     {
      "k": 36,
+     "result": "w1"
+    },
+    {
+     "k": 46,
      "result": "w1"
     }
    ]
@@ -4630,6 +4746,10 @@
     {
      "k": 36,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
     }
    ]
   },
@@ -4705,6 +4825,10 @@
     },
     {
      "k": 45,
+     "result": "f"
+    },
+    {
+     "k": 46,
      "result": "f"
     }
    ]
@@ -4901,6 +5025,10 @@
     },
     {
      "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -5442,6 +5570,10 @@
     {
      "k": 45,
      "result": "f"
+    },
+    {
+     "k": 46,
+     "result": "o"
     }
    ]
   },
@@ -5910,6 +6042,282 @@
     {
      "k": 45,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "f"
+    }
+   ]
+  },
+  {
+   "name": "Noxitu",
+   "apps": 16,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 1,
+   "best": 6,
+   "history": [
+    {
+     "k": 16,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 37,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 16,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 37,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "Hi Im Yolo",
+   "apps": 15,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 4,
+   "best": 6,
+   "history": [
+    {
+     "k": 1,
+     "result": "o"
+    },
+    {
+     "k": 4,
+     "result": "o"
+    },
+    {
+     "k": 6,
+     "result": "o"
+    },
+    {
+     "k": 7,
+     "result": "o"
+    },
+    {
+     "k": 8,
+     "result": "o"
+    },
+    {
+     "k": 9,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 31,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 37,
+     "result": "f"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 1,
+     "result": "o"
+    },
+    {
+     "k": 4,
+     "result": "o"
+    },
+    {
+     "k": 6,
+     "result": "o"
+    },
+    {
+     "k": 7,
+     "result": "o"
+    },
+    {
+     "k": 8,
+     "result": "o"
+    },
+    {
+     "k": 9,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 31,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 37,
+     "result": "f"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
     }
    ]
   },
@@ -6050,138 +6458,6 @@
    ]
   },
   {
-   "name": "Noxitu",
-   "apps": 15,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 1,
-   "best": 6,
-   "history": [
-    {
-     "k": 16,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 37,
-     "result": "o"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    },
-    {
-     "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 16,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 37,
-     "result": "o"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ]
-  },
-  {
    "name": "Lazy_Echidna",
    "apps": 14,
    "wins": 0,
@@ -6306,134 +6582,6 @@
     {
      "k": 22,
      "result": "f"
-    }
-   ]
-  },
-  {
-   "name": "Hi Im Yolo",
-   "apps": 14,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 4,
-   "best": 6,
-   "history": [
-    {
-     "k": 1,
-     "result": "o"
-    },
-    {
-     "k": 4,
-     "result": "o"
-    },
-    {
-     "k": 6,
-     "result": "o"
-    },
-    {
-     "k": 7,
-     "result": "o"
-    },
-    {
-     "k": 8,
-     "result": "o"
-    },
-    {
-     "k": 9,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 31,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 37,
-     "result": "f"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 1,
-     "result": "o"
-    },
-    {
-     "k": 4,
-     "result": "o"
-    },
-    {
-     "k": 6,
-     "result": "o"
-    },
-    {
-     "k": 7,
-     "result": "o"
-    },
-    {
-     "k": 8,
-     "result": "o"
-    },
-    {
-     "k": 9,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 31,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 37,
-     "result": "f"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
     }
    ]
   },
@@ -6567,7 +6715,7 @@
   },
   {
    "name": "Matic_D",
-   "apps": 13,
+   "apps": 14,
    "wins": 0,
    "w1": 0,
    "w2": 0,
@@ -6628,6 +6776,10 @@
     {
      "k": 45,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
@@ -6687,7 +6839,7 @@
   },
   {
    "name": "DeiRex",
-   "apps": 12,
+   "apps": 13,
    "wins": 0,
    "w1": 0,
    "w2": 0,
@@ -6744,6 +6896,10 @@
     {
      "k": 46,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
@@ -6789,6 +6945,10 @@
     },
     {
      "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -6898,6 +7058,318 @@
     {
      "k": 45,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "Six",
+   "apps": 12,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "DeeDeeNaNaNa",
+   "apps": 11,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 1,
+   "best": 6,
+   "history": [
+    {
+     "k": 9,
+     "result": "o"
+    },
+    {
+     "k": 15,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 9,
+     "result": "o"
+    },
+    {
+     "k": 15,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "brrryy",
+   "apps": 11,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 5,
+   "best": 6,
+   "history": [
+    {
+     "k": 16,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "f"
+    },
+    {
+     "k": 37,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 16,
+     "result": "o"
+    },
+    {
+     "k": 18,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 35,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "f"
+    },
+    {
+     "k": 37,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "f"
     }
    ]
   },
@@ -7006,296 +7478,8 @@
    ]
   },
   {
-   "name": "Six",
-   "apps": 11,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 38,
-     "result": "o"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    },
-    {
-     "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 38,
-     "result": "o"
-    },
-    {
-     "k": 39,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "DeeDeeNaNaNa",
-   "apps": 10,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 1,
-   "best": 6,
-   "history": [
-    {
-     "k": 9,
-     "result": "o"
-    },
-    {
-     "k": 15,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    },
-    {
-     "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 9,
-     "result": "o"
-    },
-    {
-     "k": 15,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "brrryy",
-   "apps": 10,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 5,
-   "best": 6,
-   "history": [
-    {
-     "k": 16,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "f"
-    },
-    {
-     "k": 37,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 16,
-     "result": "o"
-    },
-    {
-     "k": 18,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    },
-    {
-     "k": 35,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "f"
-    },
-    {
-     "k": 37,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "f"
-    }
-   ]
-  },
-  {
    "name": "PlusMicron",
-   "apps": 10,
+   "apps": 11,
    "wins": 0,
    "w1": 0,
    "w2": 0,
@@ -7344,6 +7528,10 @@
     {
      "k": 46,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
@@ -7382,12 +7570,16 @@
     {
      "k": 44,
      "result": "f"
+    },
+    {
+     "k": 46,
+     "result": "o"
     }
    ]
   },
   {
    "name": "timesprout",
-   "apps": 10,
+   "apps": 11,
    "wins": 0,
    "w1": 0,
    "w2": 0,
@@ -7436,6 +7628,10 @@
     {
      "k": 46,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
@@ -7473,6 +7669,10 @@
     },
     {
      "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -7566,6 +7766,90 @@
    ]
   },
   {
+   "name": "Murrl",
+   "apps": 9,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 6,
+   "best": 6,
+   "history": [
+    {
+     "k": 17,
+     "result": "f"
+    },
+    {
+     "k": 18,
+     "result": "f"
+    },
+    {
+     "k": 22,
+     "result": "f"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 17,
+     "result": "f"
+    },
+    {
+     "k": 18,
+     "result": "f"
+    },
+    {
+     "k": 22,
+     "result": "f"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "f"
+    }
+   ]
+  },
+  {
    "name": "MALIYO",
    "apps": 9,
    "wins": 0,
@@ -7645,6 +7929,10 @@
     },
     {
      "k": 45,
+     "result": "f"
+    },
+    {
+     "k": 46,
      "result": "f"
     }
    ]
@@ -7730,86 +8018,6 @@
    ]
   },
   {
-   "name": "Murrl",
-   "apps": 8,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 6,
-   "best": 6,
-   "history": [
-    {
-     "k": 17,
-     "result": "f"
-    },
-    {
-     "k": 18,
-     "result": "f"
-    },
-    {
-     "k": 22,
-     "result": "f"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 38,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 17,
-     "result": "f"
-    },
-    {
-     "k": 18,
-     "result": "f"
-    },
-    {
-     "k": 22,
-     "result": "f"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 38,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "f"
-    }
-   ]
-  },
-  {
    "name": "Fly8oy",
    "apps": 8,
    "wins": 0,
@@ -7881,6 +8089,86 @@
     },
     {
      "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "M4DSCOTSM4N",
+   "apps": 8,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 36,
+     "result": "o"
+    },
+    {
+     "k": 38,
+     "result": "o"
+    },
+    {
+     "k": 39,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -8030,8 +8318,8 @@
    ]
   },
   {
-   "name": "M4DSCOTSM4N",
-   "apps": 7,
+   "name": "Akane",
+   "apps": 6,
    "wins": 0,
    "w1": 0,
    "w2": 0,
@@ -8042,15 +8330,7 @@
    "best": null,
    "history": [
     {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 38,
+     "k": 9,
      "result": "o"
     },
     {
@@ -8066,21 +8346,17 @@
      "result": "o"
     },
     {
-     "k": 46,
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 47,
      "result": "o"
     }
    ],
    "prev_history": [
     {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 38,
+     "k": 9,
      "result": "o"
     },
     {
@@ -8093,6 +8369,10 @@
     },
     {
      "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 44,
      "result": "o"
     }
    ]
@@ -8154,6 +8434,70 @@
     {
      "k": 44,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "gilgool",
+   "apps": 6,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 41,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
     }
    ]
   },
@@ -8214,7 +8558,7 @@
    ]
   },
   {
-   "name": "Akane",
+   "name": "BB_Benji",
    "apps": 5,
    "wins": 0,
    "w1": 0,
@@ -8226,41 +8570,37 @@
    "best": null,
    "history": [
     {
-     "k": 9,
+     "k": 4,
      "result": "o"
     },
     {
-     "k": 39,
+     "k": 34,
      "result": "o"
     },
     {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
+     "k": 36,
      "result": "o"
     },
     {
      "k": 44,
      "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
     }
    ],
    "prev_history": [
     {
-     "k": 9,
+     "k": 4,
      "result": "o"
     },
     {
-     "k": 39,
+     "k": 34,
      "result": "o"
     },
     {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 42,
+     "k": 36,
      "result": "o"
     },
     {
@@ -8374,57 +8714,9 @@
     {
      "k": 45,
      "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "gilgool",
-   "apps": 5,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
     },
     {
      "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 41,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
      "result": "o"
     }
    ]
@@ -8477,6 +8769,10 @@
     },
     {
      "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -8669,54 +8965,6 @@
     },
     {
      "k": 18,
-     "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "BB_Benji",
-   "apps": 4,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 4,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 4,
-     "result": "o"
-    },
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 36,
-     "result": "o"
-    },
-    {
-     "k": 44,
      "result": "o"
     }
    ]
@@ -8962,6 +9210,182 @@
    ]
   },
   {
+   "name": "M4rv",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 2,
+   "best": 6,
+   "history": [
+    {
+     "k": 15,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 15,
+     "result": "o"
+    },
+    {
+     "k": 26,
+     "result": "f"
+    },
+    {
+     "k": 33,
+     "result": "f"
+    }
+   ]
+  },
+  {
+   "name": "Redstony",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 1,
+   "best": 6,
+   "history": [
+    {
+     "k": 18,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 18,
+     "result": "f"
+    },
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "Azalea",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 2,
+   "best": 6,
+   "history": [
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "f"
+    },
+    {
+     "k": 43,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 33,
+     "result": "o"
+    },
+    {
+     "k": 41,
+     "result": "f"
+    },
+    {
+     "k": 43,
+     "result": "f"
+    }
+   ]
+  },
+  {
+   "name": "Victor",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 34,
+     "result": "o"
+    },
+    {
+     "k": 42,
+     "result": "o"
+    },
+    {
+     "k": 43,
+     "result": "o"
+    }
+   ]
+  },
+  {
    "name": "Zeus",
    "apps": 4,
    "wins": 0,
@@ -9101,6 +9525,94 @@
     },
     {
      "k": 43,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "IronDragon111000",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "Mr Croc",
+   "apps": 4,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    },
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 44,
+     "result": "o"
+    },
+    {
+     "k": 45,
+     "result": "o"
+    },
+    {
+     "k": 46,
      "result": "o"
     }
    ]
@@ -9426,86 +9938,6 @@
    ]
   },
   {
-   "name": "M4rv",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 2,
-   "best": 6,
-   "history": [
-    {
-     "k": 15,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 15,
-     "result": "o"
-    },
-    {
-     "k": 26,
-     "result": "f"
-    },
-    {
-     "k": 33,
-     "result": "f"
-    }
-   ]
-  },
-  {
-   "name": "Redstony",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 1,
-   "best": 6,
-   "history": [
-    {
-     "k": 18,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 18,
-     "result": "f"
-    },
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ]
-  },
-  {
    "name": "376",
    "apps": 3,
    "wins": 0,
@@ -9581,86 +10013,6 @@
     },
     {
      "k": 35,
-     "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "Azalea",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 2,
-   "best": 6,
-   "history": [
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "f"
-    },
-    {
-     "k": 43,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 33,
-     "result": "o"
-    },
-    {
-     "k": 41,
-     "result": "f"
-    },
-    {
-     "k": 43,
-     "result": "f"
-    }
-   ]
-  },
-  {
-   "name": "Victor",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 34,
-     "result": "o"
-    },
-    {
-     "k": 42,
-     "result": "o"
-    },
-    {
-     "k": 43,
      "result": "o"
     }
    ]
@@ -9778,77 +10130,9 @@
     {
      "k": 44,
      "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "IronDragon111000",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
     },
     {
      "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    }
-   ]
-  },
-  {
-   "name": "Mr Croc",
-   "apps": 3,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 0,
-   "best": null,
-   "history": [
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
-     "result": "o"
-    },
-    {
-     "k": 46,
-     "result": "o"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 44,
-     "result": "o"
-    },
-    {
-     "k": 45,
      "result": "o"
     }
    ]
@@ -10710,6 +10994,10 @@
     {
      "k": 42,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
     }
    ]
   },
@@ -10834,6 +11122,38 @@
     {
      "k": 44,
      "result": "o"
+    },
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "LKat",
+   "apps": 2,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 2,
+   "best": 6,
+   "history": [
+    {
+     "k": 45,
+     "result": "f"
+    },
+    {
+     "k": 47,
+     "result": "f"
+    }
+   ],
+   "prev_history": [
+    {
+     "k": 45,
+     "result": "f"
     }
    ]
   },
@@ -13574,30 +13894,6 @@
    ]
   },
   {
-   "name": "LKat",
-   "apps": 1,
-   "wins": 0,
-   "w1": 0,
-   "w2": 0,
-   "w3": 0,
-   "w4": 0,
-   "w5": 0,
-   "finalist": 1,
-   "best": 6,
-   "history": [
-    {
-     "k": 45,
-     "result": "f"
-    }
-   ],
-   "prev_history": [
-    {
-     "k": 45,
-     "result": "f"
-    }
-   ]
-  },
-  {
    "name": "hostile",
    "apps": 1,
    "wins": 0,
@@ -13734,7 +14030,12 @@
      "result": "o"
     }
    ],
-   "prev_history": []
+   "prev_history": [
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
   },
   {
    "name": "Stone-Age",
@@ -13753,7 +14054,12 @@
      "result": "o"
     }
    ],
-   "prev_history": []
+   "prev_history": [
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
   },
   {
    "name": "Shinikage221",
@@ -13772,7 +14078,12 @@
      "result": "o"
     }
    ],
-   "prev_history": []
+   "prev_history": [
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
   },
   {
    "name": "jamaica",
@@ -13791,29 +14102,53 @@
      "result": "o"
     }
    ],
+   "prev_history": [
+    {
+     "k": 46,
+     "result": "o"
+    }
+   ]
+  },
+  {
+   "name": "Roader",
+   "apps": 1,
+   "wins": 0,
+   "w1": 0,
+   "w2": 0,
+   "w3": 0,
+   "w4": 0,
+   "w5": 0,
+   "finalist": 0,
+   "best": null,
+   "history": [
+    {
+     "k": 47,
+     "result": "o"
+    }
+   ],
    "prev_history": []
   }
  ],
  "ranking": {
   "window": 26,
   "best_of": 18,
-  "window_start": 18,
-  "window_end": 46,
+  "window_start": 19,
+  "window_end": 47,
   "eligible_kerkis": 26,
   "players": [
    {
     "name": "Kernkob",
-    "points": 1890,
-    "points_all": 1890,
-    "apps": 11,
-    "wins": 10,
-    "w1": 8,
+    "points": 2090,
+    "points_all": 2090,
+    "apps": 12,
+    "wins": 11,
+    "w1": 9,
     "w2": 2,
     "w3": 0,
     "w4": 0,
     "w5": 0,
     "finalist": 1,
-    "counted": 11,
+    "counted": 12,
     "dropped": 0,
     "history": [
      {
@@ -13881,151 +14216,17 @@
       "result": "w1",
       "points": 200,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "w1",
+      "points": 200,
+      "counted": true
      }
     ],
     "rank": 1,
-    "prev_rank": 2,
-    "prev_points": 1890
-   },
-   {
-    "name": "Quickracer10",
-    "points": 1840,
-    "points_all": 1860,
-    "apps": 21,
-    "wins": 14,
-    "w1": 4,
-    "w2": 3,
-    "w3": 4,
-    "w4": 2,
-    "w5": 1,
-    "finalist": 6,
-    "counted": 18,
-    "dropped": 2,
-    "history": [
-     {
-      "k": 18,
-      "result": "w1",
-      "points": 200,
-      "counted": true
-     },
-     {
-      "k": 22,
-      "result": "w2",
-      "points": 140,
-      "counted": true
-     },
-     {
-      "k": 23,
-      "result": "w3",
-      "points": 100,
-      "counted": true
-     },
-     {
-      "k": 24,
-      "result": "w2",
-      "points": 140,
-      "counted": true
-     },
-     {
-      "k": 25,
-      "result": "w3",
-      "points": 100,
-      "counted": true
-     },
-     {
-      "k": 26,
-      "result": "w3",
-      "points": 100,
-      "counted": true
-     },
-     {
-      "k": 27,
-      "result": "w1",
-      "points": 200,
-      "counted": true
-     },
-     {
-      "k": 28,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 29,
-      "result": "w1",
-      "points": 200,
-      "counted": true
-     },
-     {
-      "k": 32,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 33,
-      "result": "w1",
-      "points": 200,
-      "counted": true
-     },
-     {
-      "k": 34,
-      "result": "w4",
-      "points": 70,
-      "counted": true
-     },
-     {
-      "k": 35,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 36,
-      "result": "w3",
-      "points": 100,
-      "counted": true
-     },
-     {
-      "k": 37,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 38,
-      "result": "w5",
-      "points": 40,
-      "counted": true
-     },
-     {
-      "k": 39,
-      "result": "w4",
-      "points": 70,
-      "counted": true
-     },
-     {
-      "k": 41,
-      "result": "w2",
-      "points": 140,
-      "counted": true
-     },
-     {
-      "k": 44,
-      "result": "f",
-      "points": 10,
-      "counted": false
-     },
-     {
-      "k": 46,
-      "result": "f",
-      "points": 10,
-      "counted": false
-     }
-    ],
-    "rank": 2,
     "prev_rank": 1,
-    "prev_points": 1900
+    "prev_points": 1890
    },
    {
     "name": "RoundNzt",
@@ -14043,12 +14244,6 @@
     "dropped": 2,
     "history": [
      {
-      "k": 18,
-      "result": "w5",
-      "points": 40,
-      "counted": true
-     },
-     {
       "k": 19,
       "result": "w2",
       "points": 140,
@@ -14161,25 +14356,165 @@
       "result": "w3",
       "points": 100,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "w5",
+      "points": 40,
+      "counted": true
+     }
+    ],
+    "rank": 2,
+    "prev_rank": 3,
+    "prev_points": 1830
+   },
+   {
+    "name": "Quickracer10",
+    "points": 1650,
+    "points_all": 1660,
+    "apps": 21,
+    "wins": 13,
+    "w1": 3,
+    "w2": 3,
+    "w3": 4,
+    "w4": 2,
+    "w5": 1,
+    "finalist": 6,
+    "counted": 18,
+    "dropped": 1,
+    "history": [
+     {
+      "k": 22,
+      "result": "w2",
+      "points": 140,
+      "counted": true
+     },
+     {
+      "k": 23,
+      "result": "w3",
+      "points": 100,
+      "counted": true
+     },
+     {
+      "k": 24,
+      "result": "w2",
+      "points": 140,
+      "counted": true
+     },
+     {
+      "k": 25,
+      "result": "w3",
+      "points": 100,
+      "counted": true
+     },
+     {
+      "k": 26,
+      "result": "w3",
+      "points": 100,
+      "counted": true
+     },
+     {
+      "k": 27,
+      "result": "w1",
+      "points": 200,
+      "counted": true
+     },
+     {
+      "k": 28,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 29,
+      "result": "w1",
+      "points": 200,
+      "counted": true
+     },
+     {
+      "k": 32,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 33,
+      "result": "w1",
+      "points": 200,
+      "counted": true
+     },
+     {
+      "k": 34,
+      "result": "w4",
+      "points": 70,
+      "counted": true
+     },
+     {
+      "k": 35,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 36,
+      "result": "w3",
+      "points": 100,
+      "counted": true
+     },
+     {
+      "k": 37,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 38,
+      "result": "w5",
+      "points": 40,
+      "counted": true
+     },
+     {
+      "k": 39,
+      "result": "w4",
+      "points": 70,
+      "counted": true
+     },
+     {
+      "k": 41,
+      "result": "w2",
+      "points": 140,
+      "counted": true
+     },
+     {
+      "k": 44,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 46,
+      "result": "f",
+      "points": 10,
+      "counted": false
      }
     ],
     "rank": 3,
-    "prev_rank": 3,
-    "prev_points": 1870
+    "prev_rank": 2,
+    "prev_points": 1840
    },
    {
     "name": "ZOMAN",
-    "points": 1570,
-    "points_all": 1570,
-    "apps": 13,
-    "wins": 11,
+    "points": 1640,
+    "points_all": 1640,
+    "apps": 14,
+    "wins": 12,
     "w1": 5,
     "w2": 2,
     "w3": 1,
-    "w4": 2,
+    "w4": 3,
     "w5": 1,
     "finalist": 1,
-    "counted": 12,
+    "counted": 13,
     "dropped": 0,
     "history": [
      {
@@ -14253,25 +14588,31 @@
       "result": "w2",
       "points": 140,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "w4",
+      "points": 70,
+      "counted": true
      }
     ],
     "rank": 4,
     "prev_rank": 4,
-    "prev_points": 1630
+    "prev_points": 1570
    },
    {
     "name": "JakeAdjacent",
-    "points": 1300,
-    "points_all": 1300,
-    "apps": 15,
-    "wins": 10,
+    "points": 1400,
+    "points_all": 1400,
+    "apps": 16,
+    "wins": 11,
     "w1": 2,
     "w2": 5,
-    "w3": 0,
+    "w3": 1,
     "w4": 1,
     "w5": 2,
     "finalist": 5,
-    "counted": 15,
+    "counted": 16,
     "dropped": 0,
     "history": [
      {
@@ -14363,6 +14704,12 @@
       "result": "w5",
       "points": 40,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "w3",
+      "points": 100,
+      "counted": true
      }
     ],
     "rank": 5,
@@ -14371,25 +14718,19 @@
    },
    {
     "name": "Lexer",
-    "points": 1260,
-    "points_all": 1310,
+    "points": 1130,
+    "points_all": 1180,
     "apps": 23,
-    "wins": 13,
+    "wins": 12,
     "w1": 0,
-    "w2": 3,
+    "w2": 2,
     "w3": 4,
     "w4": 5,
     "w5": 1,
-    "finalist": 10,
+    "finalist": 11,
     "counted": 18,
     "dropped": 5,
     "history": [
-     {
-      "k": 18,
-      "result": "w2",
-      "points": 140,
-      "counted": true
-     },
      {
       "k": 19,
       "result": "f",
@@ -14460,7 +14801,7 @@
       "k": 34,
       "result": "f",
       "points": 10,
-      "counted": false
+      "counted": true
      },
      {
       "k": 35,
@@ -14521,6 +14862,12 @@
       "result": "f",
       "points": 10,
       "counted": false
+     },
+     {
+      "k": 47,
+      "result": "f",
+      "points": 10,
+      "counted": false
      }
     ],
     "rank": 6,
@@ -14529,25 +14876,19 @@
    },
    {
     "name": "PandaMane",
-    "points": 1070,
-    "points_all": 1070,
-    "apps": 14,
-    "wins": 11,
+    "points": 1000,
+    "points_all": 1000,
+    "apps": 13,
+    "wins": 10,
     "w1": 0,
     "w2": 3,
     "w3": 4,
-    "w4": 2,
+    "w4": 1,
     "w5": 2,
     "finalist": 3,
-    "counted": 14,
+    "counted": 13,
     "dropped": 0,
     "history": [
-     {
-      "k": 18,
-      "result": "w4",
-      "points": 70,
-      "counted": true
-     },
      {
       "k": 19,
       "result": "w4",
@@ -14629,7 +14970,7 @@
     ],
     "rank": 7,
     "prev_rank": 7,
-    "prev_points": 1110
+    "prev_points": 1070
    },
    {
     "name": "justMaki",
@@ -14666,22 +15007,22 @@
      }
     ],
     "rank": 8,
-    "prev_rank": 10,
-    "prev_points": 400
+    "prev_rank": 8,
+    "prev_points": 600
    },
    {
     "name": "microways",
-    "points": 410,
-    "points_all": 410,
-    "apps": 10,
-    "wins": 3,
+    "points": 550,
+    "points_all": 550,
+    "apps": 11,
+    "wins": 4,
     "w1": 1,
-    "w2": 0,
+    "w2": 1,
     "w3": 0,
     "w4": 2,
     "w5": 0,
     "finalist": 7,
-    "counted": 10,
+    "counted": 11,
     "dropped": 0,
     "history": [
      {
@@ -14743,6 +15084,12 @@
       "result": "f",
       "points": 10,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "w2",
+      "points": 140,
+      "counted": true
      }
     ],
     "rank": 9,
@@ -14751,25 +15098,19 @@
    },
    {
     "name": "JobW",
-    "points": 380,
-    "points_all": 380,
-    "apps": 10,
+    "points": 370,
+    "points_all": 370,
+    "apps": 9,
     "wins": 3,
     "w1": 1,
     "w2": 0,
     "w3": 1,
     "w4": 0,
     "w5": 1,
-    "finalist": 4,
-    "counted": 7,
+    "finalist": 3,
+    "counted": 6,
     "dropped": 0,
     "history": [
-     {
-      "k": 18,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
      {
       "k": 22,
       "result": "w1",
@@ -14808,8 +15149,8 @@
      }
     ],
     "rank": 10,
-    "prev_rank": 8,
-    "prev_points": 480
+    "prev_rank": 10,
+    "prev_points": 380
    },
    {
     "name": "Tommygaming",
@@ -14858,8 +15199,8 @@
      }
     ],
     "rank": 11,
-    "prev_rank": 14,
-    "prev_points": 290
+    "prev_rank": 11,
+    "prev_points": 360
    },
    {
     "name": "Sandals",
@@ -14920,7 +15261,7 @@
      }
     ],
     "rank": 12,
-    "prev_rank": 11,
+    "prev_rank": 12,
     "prev_points": 350
    },
    {
@@ -14964,22 +15305,22 @@
      }
     ],
     "rank": 13,
-    "prev_rank": 12,
+    "prev_rank": 13,
     "prev_points": 350
    },
    {
     "name": "Sterben",
-    "points": 330,
-    "points_all": 330,
-    "apps": 10,
+    "points": 340,
+    "points_all": 340,
+    "apps": 11,
     "wins": 6,
     "w1": 0,
     "w2": 0,
     "w3": 0,
     "w4": 2,
     "w5": 4,
-    "finalist": 3,
-    "counted": 9,
+    "finalist": 4,
+    "counted": 10,
     "dropped": 0,
     "history": [
      {
@@ -15035,25 +15376,31 @@
       "result": "w5",
       "points": 40,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "f",
+      "points": 10,
+      "counted": true
      }
     ],
     "rank": 14,
-    "prev_rank": 13,
+    "prev_rank": 14,
     "prev_points": 330
    },
    {
     "name": "Minkus",
-    "points": 270,
-    "points_all": 270,
-    "apps": 11,
+    "points": 280,
+    "points_all": 280,
+    "apps": 12,
     "wins": 4,
     "w1": 0,
     "w2": 0,
     "w3": 1,
     "w4": 0,
     "w5": 3,
-    "finalist": 5,
-    "counted": 9,
+    "finalist": 6,
+    "counted": 10,
     "dropped": 0,
     "history": [
      {
@@ -15109,16 +15456,22 @@
       "result": "w5",
       "points": 40,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "f",
+      "points": 10,
+      "counted": true
      }
     ],
     "rank": 15,
-    "prev_rank": 17,
-    "prev_points": 230
+    "prev_rank": 15,
+    "prev_points": 270
    },
    {
     "name": "rtube",
-    "points": 240,
-    "points_all": 240,
+    "points": 250,
+    "points_all": 250,
     "apps": 10,
     "wins": 3,
     "w1": 0,
@@ -15126,8 +15479,8 @@
     "w3": 1,
     "w4": 1,
     "w5": 1,
-    "finalist": 3,
-    "counted": 6,
+    "finalist": 4,
+    "counted": 7,
     "dropped": 0,
     "history": [
      {
@@ -15165,41 +15518,15 @@
       "result": "w3",
       "points": 100,
       "counted": true
+     },
+     {
+      "k": 47,
+      "result": "f",
+      "points": 10,
+      "counted": true
      }
     ],
     "rank": 16,
-    "prev_rank": 15,
-    "prev_points": 240
-   },
-   {
-    "name": "Naomi",
-    "points": 240,
-    "points_all": 240,
-    "apps": 2,
-    "wins": 2,
-    "w1": 0,
-    "w2": 1,
-    "w3": 1,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 0,
-    "counted": 2,
-    "dropped": 0,
-    "history": [
-     {
-      "k": 18,
-      "result": "w3",
-      "points": 100,
-      "counted": true
-     },
-     {
-      "k": 29,
-      "result": "w2",
-      "points": 140,
-      "counted": true
-     }
-    ],
-    "rank": 17,
     "prev_rank": 16,
     "prev_points": 240
    },
@@ -15249,31 +15576,25 @@
       "counted": true
      }
     ],
-    "rank": 18,
+    "rank": 17,
     "prev_rank": 18,
-    "prev_points": 160
+    "prev_points": 170
    },
    {
     "name": "MackCheesy",
-    "points": 150,
-    "points_all": 150,
-    "apps": 9,
+    "points": 140,
+    "points_all": 140,
+    "apps": 8,
     "wins": 2,
     "w1": 0,
     "w2": 0,
     "w3": 0,
     "w4": 1,
     "w5": 1,
-    "finalist": 4,
-    "counted": 6,
+    "finalist": 3,
+    "counted": 5,
     "dropped": 0,
     "history": [
-     {
-      "k": 18,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
      {
       "k": 26,
       "result": "f",
@@ -15305,15 +15626,41 @@
       "counted": true
      }
     ],
-    "rank": 19,
+    "rank": 18,
     "prev_rank": 19,
     "prev_points": 150
+   },
+   {
+    "name": "Naomi",
+    "points": 140,
+    "points_all": 140,
+    "apps": 1,
+    "wins": 1,
+    "w1": 0,
+    "w2": 1,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 0,
+    "counted": 1,
+    "dropped": 0,
+    "history": [
+     {
+      "k": 29,
+      "result": "w2",
+      "points": 140,
+      "counted": true
+     }
+    ],
+    "rank": 19,
+    "prev_rank": 17,
+    "prev_points": 240
    },
    {
     "name": "ping",
     "points": 110,
     "points_all": 110,
-    "apps": 11,
+    "apps": 10,
     "wins": 1,
     "w1": 0,
     "w2": 0,
@@ -15494,58 +15841,8 @@
      }
     ],
     "rank": 23,
-    "prev_rank": 24,
-    "prev_points": 50
-   },
-   {
-    "name": "Murrl",
-    "points": 50,
-    "points_all": 50,
-    "apps": 7,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 5,
-    "counted": 5,
-    "dropped": 0,
-    "history": [
-     {
-      "k": 18,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 22,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 26,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 41,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     },
-     {
-      "k": 44,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     }
-    ],
-    "rank": 24,
     "prev_rank": 23,
-    "prev_points": 60
+    "prev_points": 50
    },
    {
     "name": "Hydro",
@@ -15569,7 +15866,7 @@
       "counted": true
      }
     ],
-    "rank": 25,
+    "rank": 24,
     "prev_rank": 25,
     "prev_points": 40
    },
@@ -15613,15 +15910,15 @@
       "counted": true
      }
     ],
-    "rank": 26,
-    "prev_rank": 28,
-    "prev_points": 30
+    "rank": 25,
+    "prev_rank": 26,
+    "prev_points": 40
    },
    {
     "name": "Hi Im Yolo",
     "points": 40,
     "points_all": 40,
-    "apps": 8,
+    "apps": 9,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -15657,9 +15954,53 @@
       "counted": true
      }
     ],
-    "rank": 27,
-    "prev_rank": 26,
+    "rank": 26,
+    "prev_rank": 27,
     "prev_points": 40
+   },
+   {
+    "name": "Murrl",
+    "points": 40,
+    "points_all": 40,
+    "apps": 7,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 4,
+    "counted": 4,
+    "dropped": 0,
+    "history": [
+     {
+      "k": 22,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 26,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 41,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 44,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     }
+    ],
+    "rank": 27,
+    "prev_rank": 24,
+    "prev_points": 50
    },
    {
     "name": "MALIYO",
@@ -15702,8 +16043,8 @@
      }
     ],
     "rank": 28,
-    "prev_rank": 30,
-    "prev_points": 30
+    "prev_rank": 28,
+    "prev_points": 40
    },
    {
     "name": "St Nicholas",
@@ -15740,7 +16081,7 @@
      }
     ],
     "rank": 29,
-    "prev_rank": 27,
+    "prev_rank": 29,
     "prev_points": 30
    },
    {
@@ -15778,7 +16119,7 @@
      }
     ],
     "rank": 30,
-    "prev_rank": 29,
+    "prev_rank": 30,
     "prev_points": 30
    },
    {
@@ -15817,7 +16158,7 @@
     "name": "PlusMicron",
     "points": 20,
     "points_all": 20,
-    "apps": 10,
+    "apps": 11,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -15849,7 +16190,7 @@
     "name": "M4rv",
     "points": 20,
     "points_all": 20,
-    "apps": 2,
+    "apps": 3,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -15881,7 +16222,7 @@
     "name": "Azalea",
     "points": 20,
     "points_all": 20,
-    "apps": 3,
+    "apps": 4,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -15974,10 +16315,42 @@
     "prev_points": 20
    },
    {
+    "name": "LKat",
+    "points": 20,
+    "points_all": 20,
+    "apps": 2,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 2,
+    "counted": 2,
+    "dropped": 0,
+    "history": [
+     {
+      "k": 45,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     },
+     {
+      "k": 47,
+      "result": "f",
+      "points": 10,
+      "counted": true
+     }
+    ],
+    "rank": 37,
+    "prev_rank": 50,
+    "prev_points": 10
+   },
+   {
     "name": "Shadynook",
     "points": 10,
     "points_all": 10,
-    "apps": 6,
+    "apps": 5,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -15995,7 +16368,7 @@
       "counted": true
      }
     ],
-    "rank": 37,
+    "rank": 38,
     "prev_rank": 37,
     "prev_points": 10
    },
@@ -16021,8 +16394,8 @@
       "counted": true
      }
     ],
-    "rank": 38,
-    "prev_rank": 39,
+    "rank": 39,
+    "prev_rank": 38,
     "prev_points": 10
    },
    {
@@ -16047,8 +16420,8 @@
       "counted": true
      }
     ],
-    "rank": 39,
-    "prev_rank": 38,
+    "rank": 40,
+    "prev_rank": 39,
     "prev_points": 10
    },
    {
@@ -16073,7 +16446,7 @@
       "counted": true
      }
     ],
-    "rank": 40,
+    "rank": 41,
     "prev_rank": 40,
     "prev_points": 10
    },
@@ -16099,15 +16472,15 @@
       "counted": true
      }
     ],
-    "rank": 41,
-    "prev_rank": 42,
+    "rank": 42,
+    "prev_rank": 41,
     "prev_points": 10
    },
    {
     "name": "Lazy_Echidna",
     "points": 10,
     "points_all": 10,
-    "apps": 2,
+    "apps": 1,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -16125,8 +16498,8 @@
       "counted": true
      }
     ],
-    "rank": 42,
-    "prev_rank": 41,
+    "rank": 43,
+    "prev_rank": 42,
     "prev_points": 10
    },
    {
@@ -16151,7 +16524,7 @@
       "counted": true
      }
     ],
-    "rank": 43,
+    "rank": 44,
     "prev_rank": 43,
     "prev_points": 10
    },
@@ -16159,7 +16532,7 @@
     "name": "variableferret",
     "points": 10,
     "points_all": 10,
-    "apps": 6,
+    "apps": 5,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -16177,7 +16550,7 @@
       "counted": true
      }
     ],
-    "rank": 44,
+    "rank": 45,
     "prev_rank": 44,
     "prev_points": 10
    },
@@ -16203,34 +16576,8 @@
       "counted": true
      }
     ],
-    "rank": 45,
-    "prev_rank": 45,
-    "prev_points": 10
-   },
-   {
-    "name": "Redstony",
-    "points": 10,
-    "points_all": 10,
-    "apps": 3,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 1,
-    "counted": 1,
-    "dropped": 0,
-    "history": [
-     {
-      "k": 18,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     }
-    ],
     "rank": 46,
-    "prev_rank": 46,
+    "prev_rank": 45,
     "prev_points": 10
    },
    {
@@ -16310,32 +16657,6 @@
     "rank": 49,
     "prev_rank": 49,
     "prev_points": 10
-   },
-   {
-    "name": "LKat",
-    "points": 10,
-    "points_all": 10,
-    "apps": 1,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 1,
-    "counted": 1,
-    "dropped": 0,
-    "history": [
-     {
-      "k": 45,
-      "result": "f",
-      "points": 10,
-      "counted": true
-     }
-    ],
-    "rank": 50,
-    "prev_rank": 50,
-    "prev_points": 10
    }
   ]
  },
@@ -16345,8 +16666,8 @@
   "players": [
    {
     "name": "justMaki",
-    "mu": 2058.8,
-    "sigma": 165.3,
+    "mu": 2047.6,
+    "sigma": 180.3,
     "apps": 4,
     "wins": 4,
     "w1": 4,
@@ -16382,16 +16703,16 @@
      }
     ],
     "rank": 1,
-    "prev_rank": 2,
-    "prev_mu": 1970.0
+    "prev_rank": 1,
+    "prev_mu": 2058.8
    },
    {
     "name": "Kernkob",
-    "mu": 1994.2,
-    "sigma": 128.8,
-    "apps": 15,
-    "wins": 14,
-    "w1": 11,
+    "mu": 2025.2,
+    "sigma": 108.3,
+    "apps": 16,
+    "wins": 15,
+    "w1": 12,
     "w2": 2,
     "w3": 0,
     "w4": 0,
@@ -16487,22 +16808,28 @@
       "mu": 2025.1,
       "sigma": 83.8,
       "result": "w1"
+     },
+     {
+      "k": 47,
+      "mu": 2025.2,
+      "sigma": 108.3,
+      "result": "w1"
      }
     ],
     "rank": 2,
-    "prev_rank": 1,
-    "prev_mu": 2004.3
+    "prev_rank": 2,
+    "prev_mu": 1994.2
    },
    {
     "name": "ZOMAN",
-    "mu": 1946.7,
-    "sigma": 90.1,
-    "apps": 17,
-    "wins": 15,
+    "mu": 1930.4,
+    "sigma": 82.2,
+    "apps": 18,
+    "wins": 16,
     "w1": 8,
     "w2": 2,
     "w3": 2,
-    "w4": 2,
+    "w4": 3,
     "w5": 1,
     "finalist": 1,
     "history": [
@@ -16607,23 +16934,29 @@
       "mu": 1946.7,
       "sigma": 90.1,
       "result": "w2"
+     },
+     {
+      "k": 47,
+      "mu": 1930.4,
+      "sigma": 82.2,
+      "result": "w4"
      }
     ],
     "rank": 3,
     "prev_rank": 3,
-    "prev_mu": 1945.9
+    "prev_mu": 1946.7
    },
    {
     "name": "RoundNzt",
-    "mu": 1898.6,
+    "mu": 1885.0,
     "sigma": 80,
-    "apps": 32,
-    "wins": 29,
+    "apps": 33,
+    "wins": 30,
     "w1": 2,
     "w2": 9,
     "w3": 8,
     "w4": 6,
-    "w5": 4,
+    "w5": 5,
     "finalist": 3,
     "history": [
      {
@@ -16817,21 +17150,27 @@
       "mu": 1898.6,
       "sigma": 80,
       "result": "w3"
+     },
+     {
+      "k": 47,
+      "mu": 1885.0,
+      "sigma": 80,
+      "result": "w5"
      }
     ],
     "rank": 4,
     "prev_rank": 4,
-    "prev_mu": 1902.3
+    "prev_mu": 1898.6
    },
    {
     "name": "JakeAdjacent",
-    "mu": 1819.4,
-    "sigma": 105.0,
-    "apps": 15,
-    "wins": 10,
+    "mu": 1831.4,
+    "sigma": 93.0,
+    "apps": 16,
+    "wins": 11,
     "w1": 2,
     "w2": 5,
-    "w3": 0,
+    "w3": 1,
     "w4": 1,
     "w5": 2,
     "finalist": 5,
@@ -16925,15 +17264,105 @@
       "mu": 1825.9,
       "sigma": 90.0,
       "result": "w5"
+     },
+     {
+      "k": 47,
+      "mu": 1831.4,
+      "sigma": 93.0,
+      "result": "w3"
      }
     ],
     "rank": 5,
     "prev_rank": 5,
-    "prev_mu": 1825.9
+    "prev_mu": 1819.4
+   },
+   {
+    "name": "microways",
+    "mu": 1821.1,
+    "sigma": 109.9,
+    "apps": 11,
+    "wins": 4,
+    "w1": 1,
+    "w2": 1,
+    "w3": 0,
+    "w4": 2,
+    "w5": 0,
+    "finalist": 7,
+    "history": [
+     {
+      "k": 29,
+      "mu": 1650.8,
+      "sigma": 173.6,
+      "result": "f"
+     },
+     {
+      "k": 31,
+      "mu": 1671.9,
+      "sigma": 131.1,
+      "result": "f"
+     },
+     {
+      "k": 32,
+      "mu": 1680.4,
+      "sigma": 109.7,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1719.6,
+      "sigma": 96.2,
+      "result": "w4"
+     },
+     {
+      "k": 36,
+      "mu": 1707.8,
+      "sigma": 106.7,
+      "result": "f"
+     },
+     {
+      "k": 37,
+      "mu": 1865.9,
+      "sigma": 127.0,
+      "result": "w1"
+     },
+     {
+      "k": 38,
+      "mu": 1818.2,
+      "sigma": 107.2,
+      "result": "f"
+     },
+     {
+      "k": 39,
+      "mu": 1791.8,
+      "sigma": 94.5,
+      "result": "f"
+     },
+     {
+      "k": 42,
+      "mu": 1800.8,
+      "sigma": 96.0,
+      "result": "w4"
+     },
+     {
+      "k": 43,
+      "mu": 1781.9,
+      "sigma": 86.6,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1821.1,
+      "sigma": 109.9,
+      "result": "w2"
+     }
+    ],
+    "rank": 6,
+    "prev_rank": 9,
+    "prev_mu": 1765.3
    },
    {
     "name": "Naomi",
-    "mu": 1794.2,
+    "mu": 1788.4,
     "sigma": 350,
     "apps": 5,
     "wins": 5,
@@ -16975,22 +17404,208 @@
       "result": "w2"
      }
     ],
-    "rank": 6,
+    "rank": 7,
     "prev_rank": 6,
-    "prev_mu": 1800.2
+    "prev_mu": 1794.2
+   },
+   {
+    "name": "PandaMane",
+    "mu": 1776.5,
+    "sigma": 176.8,
+    "apps": 28,
+    "wins": 15,
+    "w1": 0,
+    "w2": 3,
+    "w3": 4,
+    "w4": 5,
+    "w5": 3,
+    "finalist": 5,
+    "history": [
+     {
+      "k": 1,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 2,
+      "mu": 1500.0,
+      "sigma": 131.1,
+      "result": "o"
+     },
+     {
+      "k": 4,
+      "mu": 1500.0,
+      "sigma": 118.0,
+      "result": "o"
+     },
+     {
+      "k": 5,
+      "mu": 1500.0,
+      "sigma": 101.6,
+      "result": "o"
+     },
+     {
+      "k": 6,
+      "mu": 1500.0,
+      "sigma": 90.6,
+      "result": "o"
+     },
+     {
+      "k": 7,
+      "mu": 1500.0,
+      "sigma": 82.5,
+      "result": "o"
+     },
+     {
+      "k": 8,
+      "mu": 1500.0,
+      "sigma": 80,
+      "result": "o"
+     },
+     {
+      "k": 9,
+      "mu": 1527.6,
+      "sigma": 80,
+      "result": "f"
+     },
+     {
+      "k": 12,
+      "mu": 1624.9,
+      "sigma": 110.1,
+      "result": "w4"
+     },
+     {
+      "k": 13,
+      "mu": 1682.8,
+      "sigma": 101.4,
+      "result": "w4"
+     },
+     {
+      "k": 14,
+      "mu": 1686.3,
+      "sigma": 90.4,
+      "result": "f"
+     },
+     {
+      "k": 15,
+      "mu": 1654.7,
+      "sigma": 82.4,
+      "result": "o"
+     },
+     {
+      "k": 16,
+      "mu": 1683.0,
+      "sigma": 80,
+      "result": "w4"
+     },
+     {
+      "k": 17,
+      "mu": 1699.1,
+      "sigma": 80,
+      "result": "w5"
+     },
+     {
+      "k": 18,
+      "mu": 1720.0,
+      "sigma": 80,
+      "result": "w4"
+     },
+     {
+      "k": 19,
+      "mu": 1737.9,
+      "sigma": 80,
+      "result": "w4"
+     },
+     {
+      "k": 23,
+      "mu": 1745.1,
+      "sigma": 96.4,
+      "result": "w5"
+     },
+     {
+      "k": 24,
+      "mu": 1769.6,
+      "sigma": 86.8,
+      "result": "w3"
+     },
+     {
+      "k": 27,
+      "mu": 1788.4,
+      "sigma": 100.9,
+      "result": "w3"
+     },
+     {
+      "k": 28,
+      "mu": 1806.0,
+      "sigma": 90.1,
+      "result": "w3"
+     },
+     {
+      "k": 31,
+      "mu": 1778.3,
+      "sigma": 93.0,
+      "result": "f"
+     },
+     {
+      "k": 32,
+      "mu": 1808.8,
+      "sigma": 84.3,
+      "result": "w2"
+     },
+     {
+      "k": 33,
+      "mu": 1830.1,
+      "sigma": 80,
+      "result": "w2"
+     },
+     {
+      "k": 34,
+      "mu": 1846.7,
+      "sigma": 80,
+      "result": "w2"
+     },
+     {
+      "k": 35,
+      "mu": 1826.4,
+      "sigma": 80,
+      "result": "f"
+     },
+     {
+      "k": 36,
+      "mu": 1809.0,
+      "sigma": 80,
+      "result": "f"
+     },
+     {
+      "k": 39,
+      "mu": 1797.5,
+      "sigma": 96.4,
+      "result": "w5"
+     },
+     {
+      "k": 41,
+      "mu": 1812.1,
+      "sigma": 86.8,
+      "result": "w3"
+     }
+    ],
+    "rank": 8,
+    "prev_rank": 8,
+    "prev_mu": 1782.1
    },
    {
     "name": "Lexer",
-    "mu": 1788.2,
-    "sigma": 95,
-    "apps": 37,
+    "mu": 1772.0,
+    "sigma": 85.8,
+    "apps": 38,
     "wins": 14,
     "w1": 0,
     "w2": 3,
     "w3": 4,
     "w4": 5,
     "w5": 2,
-    "finalist": 17,
+    "finalist": 18,
     "history": [
      {
       "k": 1,
@@ -17213,279 +17828,21 @@
       "mu": 1794.1,
       "sigma": 80,
       "result": "f"
-     }
-    ],
-    "rank": 7,
-    "prev_rank": 7,
-    "prev_mu": 1794.1
-   },
-   {
-    "name": "PandaMane",
-    "mu": 1782.1,
-    "sigma": 161.8,
-    "apps": 28,
-    "wins": 15,
-    "w1": 0,
-    "w2": 3,
-    "w3": 4,
-    "w4": 5,
-    "w5": 3,
-    "finalist": 5,
-    "history": [
-     {
-      "k": 1,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
      },
      {
-      "k": 2,
-      "mu": 1500.0,
-      "sigma": 131.1,
-      "result": "o"
-     },
-     {
-      "k": 4,
-      "mu": 1500.0,
-      "sigma": 118.0,
-      "result": "o"
-     },
-     {
-      "k": 5,
-      "mu": 1500.0,
-      "sigma": 101.6,
-      "result": "o"
-     },
-     {
-      "k": 6,
-      "mu": 1500.0,
-      "sigma": 90.6,
-      "result": "o"
-     },
-     {
-      "k": 7,
-      "mu": 1500.0,
-      "sigma": 82.5,
-      "result": "o"
-     },
-     {
-      "k": 8,
-      "mu": 1500.0,
-      "sigma": 80,
-      "result": "o"
-     },
-     {
-      "k": 9,
-      "mu": 1527.6,
-      "sigma": 80,
-      "result": "f"
-     },
-     {
-      "k": 12,
-      "mu": 1624.9,
-      "sigma": 110.1,
-      "result": "w4"
-     },
-     {
-      "k": 13,
-      "mu": 1682.8,
-      "sigma": 101.4,
-      "result": "w4"
-     },
-     {
-      "k": 14,
-      "mu": 1686.3,
-      "sigma": 90.4,
-      "result": "f"
-     },
-     {
-      "k": 15,
-      "mu": 1654.7,
-      "sigma": 82.4,
-      "result": "o"
-     },
-     {
-      "k": 16,
-      "mu": 1683.0,
-      "sigma": 80,
-      "result": "w4"
-     },
-     {
-      "k": 17,
-      "mu": 1699.1,
-      "sigma": 80,
-      "result": "w5"
-     },
-     {
-      "k": 18,
-      "mu": 1720.0,
-      "sigma": 80,
-      "result": "w4"
-     },
-     {
-      "k": 19,
-      "mu": 1737.9,
-      "sigma": 80,
-      "result": "w4"
-     },
-     {
-      "k": 23,
-      "mu": 1745.1,
-      "sigma": 96.4,
-      "result": "w5"
-     },
-     {
-      "k": 24,
-      "mu": 1769.6,
-      "sigma": 86.8,
-      "result": "w3"
-     },
-     {
-      "k": 27,
-      "mu": 1788.4,
-      "sigma": 100.9,
-      "result": "w3"
-     },
-     {
-      "k": 28,
-      "mu": 1806.0,
-      "sigma": 90.1,
-      "result": "w3"
-     },
-     {
-      "k": 31,
-      "mu": 1778.3,
-      "sigma": 93.0,
-      "result": "f"
-     },
-     {
-      "k": 32,
-      "mu": 1808.8,
-      "sigma": 84.3,
-      "result": "w2"
-     },
-     {
-      "k": 33,
-      "mu": 1830.1,
-      "sigma": 80,
-      "result": "w2"
-     },
-     {
-      "k": 34,
-      "mu": 1846.7,
-      "sigma": 80,
-      "result": "w2"
-     },
-     {
-      "k": 35,
-      "mu": 1826.4,
-      "sigma": 80,
-      "result": "f"
-     },
-     {
-      "k": 36,
-      "mu": 1809.0,
-      "sigma": 80,
-      "result": "f"
-     },
-     {
-      "k": 39,
-      "mu": 1797.5,
-      "sigma": 96.4,
-      "result": "w5"
-     },
-     {
-      "k": 41,
-      "mu": 1812.1,
-      "sigma": 86.8,
-      "result": "w3"
-     }
-    ],
-    "rank": 8,
-    "prev_rank": 8,
-    "prev_mu": 1787.9
-   },
-   {
-    "name": "microways",
-    "mu": 1765.3,
-    "sigma": 131.6,
-    "apps": 10,
-    "wins": 3,
-    "w1": 1,
-    "w2": 0,
-    "w3": 0,
-    "w4": 2,
-    "w5": 0,
-    "finalist": 7,
-    "history": [
-     {
-      "k": 29,
-      "mu": 1650.8,
-      "sigma": 173.6,
-      "result": "f"
-     },
-     {
-      "k": 31,
-      "mu": 1671.9,
-      "sigma": 131.1,
-      "result": "f"
-     },
-     {
-      "k": 32,
-      "mu": 1680.4,
-      "sigma": 109.7,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1719.6,
-      "sigma": 96.2,
-      "result": "w4"
-     },
-     {
-      "k": 36,
-      "mu": 1707.8,
-      "sigma": 106.7,
-      "result": "f"
-     },
-     {
-      "k": 37,
-      "mu": 1865.9,
-      "sigma": 127.0,
-      "result": "w1"
-     },
-     {
-      "k": 38,
-      "mu": 1818.2,
-      "sigma": 107.2,
-      "result": "f"
-     },
-     {
-      "k": 39,
-      "mu": 1791.8,
-      "sigma": 94.5,
-      "result": "f"
-     },
-     {
-      "k": 42,
-      "mu": 1800.8,
-      "sigma": 96.0,
-      "result": "w4"
-     },
-     {
-      "k": 43,
-      "mu": 1781.9,
-      "sigma": 86.6,
+      "k": 47,
+      "mu": 1772.0,
+      "sigma": 85.8,
       "result": "f"
      }
     ],
     "rank": 9,
-    "prev_rank": 9,
-    "prev_mu": 1770.7
+    "prev_rank": 7,
+    "prev_mu": 1788.2
    },
    {
     "name": "Hydro",
-    "mu": 1752.6,
+    "mu": 1747.5,
     "sigma": 350,
     "apps": 14,
     "wins": 14,
@@ -17583,12 +17940,12 @@
     ],
     "rank": 10,
     "prev_rank": 10,
-    "prev_mu": 1757.7
+    "prev_mu": 1752.6
    },
    {
     "name": "Stick",
-    "mu": 1736.5,
-    "sigma": 90.8,
+    "mu": 1731.8,
+    "sigma": 105.8,
     "apps": 8,
     "wins": 2,
     "w1": 0,
@@ -17649,20 +18006,20 @@
     ],
     "rank": 11,
     "prev_rank": 11,
-    "prev_mu": 1746.0
+    "prev_mu": 1736.5
    },
    {
     "name": "Minkus",
-    "mu": 1717.2,
+    "mu": 1714.8,
     "sigma": 80,
-    "apps": 11,
+    "apps": 12,
     "wins": 4,
     "w1": 0,
     "w2": 0,
     "w3": 1,
     "w4": 0,
     "w5": 3,
-    "finalist": 5,
+    "finalist": 6,
     "history": [
      {
       "k": 35,
@@ -17729,17 +18086,563 @@
       "mu": 1717.2,
       "sigma": 80,
       "result": "w5"
+     },
+     {
+      "k": 47,
+      "mu": 1714.8,
+      "sigma": 80,
+      "result": "f"
      }
     ],
     "rank": 12,
+    "prev_rank": 12,
+    "prev_mu": 1717.2
+   },
+   {
+    "name": "Linzi",
+    "mu": 1710.0,
+    "sigma": 263.6,
+    "apps": 8,
+    "wins": 6,
+    "w1": 1,
+    "w2": 0,
+    "w3": 2,
+    "w4": 1,
+    "w5": 2,
+    "finalist": 2,
+    "history": [
+     {
+      "k": 6,
+      "mu": 1763.8,
+      "sigma": 173.6,
+      "result": "w4"
+     },
+     {
+      "k": 7,
+      "mu": 1811.6,
+      "sigma": 131.1,
+      "result": "w3"
+     },
+     {
+      "k": 9,
+      "mu": 1803.5,
+      "sigma": 118.0,
+      "result": "w5"
+     },
+     {
+      "k": 15,
+      "mu": 1744.6,
+      "sigma": 133.0,
+      "result": "f"
+     },
+     {
+      "k": 19,
+      "mu": 1794.2,
+      "sigma": 132.9,
+      "result": "w3"
+     },
+     {
+      "k": 25,
+      "mu": 1959.6,
+      "sigma": 151.4,
+      "result": "w1"
+     },
+     {
+      "k": 29,
+      "mu": 1867.5,
+      "sigma": 140.1,
+      "result": "w5"
+     },
+     {
+      "k": 39,
+      "mu": 1741.9,
+      "sigma": 158.6,
+      "result": "f"
+     }
+    ],
+    "rank": 13,
     "prev_rank": 14,
-    "prev_mu": 1703.9
+    "prev_mu": 1714.2
+   },
+   {
+    "name": "Tommygaming",
+    "mu": 1699.6,
+    "sigma": 120.6,
+    "apps": 13,
+    "wins": 4,
+    "w1": 0,
+    "w2": 1,
+    "w3": 0,
+    "w4": 3,
+    "w5": 0,
+    "finalist": 1,
+    "history": [
+     {
+      "k": 12,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 14,
+      "mu": 1500.0,
+      "sigma": 137.2,
+      "result": "o"
+     },
+     {
+      "k": 15,
+      "mu": 1500.0,
+      "sigma": 113.2,
+      "result": "o"
+     },
+     {
+      "k": 16,
+      "mu": 1500.0,
+      "sigma": 98.5,
+      "result": "o"
+     },
+     {
+      "k": 22,
+      "mu": 1678.0,
+      "sigma": 142.6,
+      "result": "w4"
+     },
+     {
+      "k": 23,
+      "mu": 1685.4,
+      "sigma": 116.1,
+      "result": "f"
+     },
+     {
+      "k": 27,
+      "mu": 1800.6,
+      "sigma": 135.3,
+      "result": "w2"
+     },
+     {
+      "k": 36,
+      "mu": 1597.7,
+      "sigma": 158.2,
+      "result": "o"
+     },
+     {
+      "k": 39,
+      "mu": 1549.7,
+      "sigma": 137.1,
+      "result": "o"
+     },
+     {
+      "k": 42,
+      "mu": 1530.9,
+      "sigma": 121.0,
+      "result": "o"
+     },
+     {
+      "k": 43,
+      "mu": 1522.6,
+      "sigma": 103.6,
+      "result": "o"
+     },
+     {
+      "k": 45,
+      "mu": 1647.1,
+      "sigma": 123.5,
+      "result": "w4"
+     },
+     {
+      "k": 46,
+      "mu": 1703.6,
+      "sigma": 105.6,
+      "result": "w4"
+     }
+    ],
+    "rank": 14,
+    "prev_rank": 15,
+    "prev_mu": 1703.6
+   },
+   {
+    "name": "Sterben",
+    "mu": 1683.8,
+    "sigma": 115.6,
+    "apps": 11,
+    "wins": 6,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 2,
+    "w5": 4,
+    "finalist": 4,
+    "history": [
+     {
+      "k": 19,
+      "mu": 1726.2,
+      "sigma": 173.6,
+      "result": "w5"
+     },
+     {
+      "k": 22,
+      "mu": 1758.5,
+      "sigma": 137.2,
+      "result": "w5"
+     },
+     {
+      "k": 25,
+      "mu": 1769.6,
+      "sigma": 128.3,
+      "result": "w5"
+     },
+     {
+      "k": 26,
+      "mu": 1749.3,
+      "sigma": 108.0,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1713.8,
+      "sigma": 135.0,
+      "result": "f"
+     },
+     {
+      "k": 36,
+      "mu": 1763.9,
+      "sigma": 127.3,
+      "result": "w4"
+     },
+     {
+      "k": 38,
+      "mu": 1789.3,
+      "sigma": 115.9,
+      "result": "w4"
+     },
+     {
+      "k": 39,
+      "mu": 1766.9,
+      "sigma": 100.3,
+      "result": "f"
+     },
+     {
+      "k": 42,
+      "mu": 1771.1,
+      "sigma": 99.9,
+      "result": "w5"
+     },
+     {
+      "k": 44,
+      "mu": 1682.9,
+      "sigma": 111.7,
+      "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1683.8,
+      "sigma": 115.6,
+      "result": "f"
+     }
+    ],
+    "rank": 15,
+    "prev_rank": 18,
+    "prev_mu": 1675.6
+   },
+   {
+    "name": "Sandals",
+    "mu": 1675.0,
+    "sigma": 240.1,
+    "apps": 13,
+    "wins": 8,
+    "w1": 0,
+    "w2": 1,
+    "w3": 4,
+    "w4": 2,
+    "w5": 1,
+    "finalist": 4,
+    "history": [
+     {
+      "k": 5,
+      "mu": 1782.7,
+      "sigma": 173.6,
+      "result": "w3"
+     },
+     {
+      "k": 9,
+      "mu": 1825.4,
+      "sigma": 147.6,
+      "result": "w3"
+     },
+     {
+      "k": 12,
+      "mu": 1771.6,
+      "sigma": 126.2,
+      "result": "f"
+     },
+     {
+      "k": 13,
+      "mu": 1801.0,
+      "sigma": 106.7,
+      "result": "w3"
+     },
+     {
+      "k": 15,
+      "mu": 1816.6,
+      "sigma": 104.0,
+      "result": "w3"
+     },
+     {
+      "k": 23,
+      "mu": 1814.2,
+      "sigma": 139.2,
+      "result": "w4"
+     },
+     {
+      "k": 28,
+      "mu": 1869.6,
+      "sigma": 141.2,
+      "result": "w2"
+     },
+     {
+      "k": 29,
+      "mu": 1813.2,
+      "sigma": 115.3,
+      "result": "f"
+     },
+     {
+      "k": 31,
+      "mu": 1822.4,
+      "sigma": 99.9,
+      "result": "w4"
+     },
+     {
+      "k": 32,
+      "mu": 1817.9,
+      "sigma": 89.4,
+      "result": "w5"
+     },
+     {
+      "k": 33,
+      "mu": 1728.9,
+      "sigma": 105.8,
+      "result": "o"
+     },
+     {
+      "k": 34,
+      "mu": 1722.6,
+      "sigma": 93.6,
+      "result": "f"
+     },
+     {
+      "k": 37,
+      "mu": 1709.9,
+      "sigma": 105.1,
+      "result": "f"
+     }
+    ],
+    "rank": 16,
+    "prev_rank": 16,
+    "prev_mu": 1678.6
+   },
+   {
+    "name": "Quickracer",
+    "mu": 1674.1,
+    "sigma": 350,
+    "apps": 1,
+    "wins": 1,
+    "w1": 0,
+    "w2": 0,
+    "w3": 1,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 0,
+    "history": [
+     {
+      "k": 21,
+      "mu": 1782.7,
+      "sigma": 173.6,
+      "result": "w3"
+     }
+    ],
+    "rank": 17,
+    "prev_rank": 17,
+    "prev_mu": 1677.6
+   },
+   {
+    "name": "LKat",
+    "mu": 1672.4,
+    "sigma": 137.2,
+    "apps": 2,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 2,
+    "history": [
+     {
+      "k": 45,
+      "mu": 1650.8,
+      "sigma": 173.6,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1672.4,
+      "sigma": 137.2,
+      "result": "f"
+     }
+    ],
+    "rank": 18,
+    "prev_rank": 22,
+    "prev_mu": 1647.8
+   },
+   {
+    "name": "rtube",
+    "mu": 1671.0,
+    "sigma": 145.7,
+    "apps": 21,
+    "wins": 9,
+    "w1": 0,
+    "w2": 0,
+    "w3": 3,
+    "w4": 2,
+    "w5": 4,
+    "finalist": 6,
+    "history": [
+     {
+      "k": 1,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 3,
+      "mu": 1594.2,
+      "sigma": 137.2,
+      "result": "f"
+     },
+     {
+      "k": 6,
+      "mu": 1635.5,
+      "sigma": 128.3,
+      "result": "f"
+     },
+     {
+      "k": 7,
+      "mu": 1701.0,
+      "sigma": 110.5,
+      "result": "w4"
+     },
+     {
+      "k": 8,
+      "mu": 1741.7,
+      "sigma": 96.7,
+      "result": "w3"
+     },
+     {
+      "k": 9,
+      "mu": 1686.2,
+      "sigma": 95.9,
+      "result": "o"
+     },
+     {
+      "k": 11,
+      "mu": 1707.4,
+      "sigma": 86.5,
+      "result": "w5"
+     },
+     {
+      "k": 13,
+      "mu": 1723.1,
+      "sigma": 90.5,
+      "result": "w5"
+     },
+     {
+      "k": 14,
+      "mu": 1736.2,
+      "sigma": 82.4,
+      "result": "w5"
+     },
+     {
+      "k": 16,
+      "mu": 1759.0,
+      "sigma": 87.6,
+      "result": "w3"
+     },
+     {
+      "k": 18,
+      "mu": 1687.7,
+      "sigma": 102.1,
+      "result": "o"
+     },
+     {
+      "k": 19,
+      "mu": 1690.2,
+      "sigma": 90.9,
+      "result": "f"
+     },
+     {
+      "k": 25,
+      "mu": 1738.8,
+      "sigma": 120.5,
+      "result": "w4"
+     },
+     {
+      "k": 27,
+      "mu": 1754.8,
+      "sigma": 112.2,
+      "result": "w5"
+     },
+     {
+      "k": 28,
+      "mu": 1741.7,
+      "sigma": 97.8,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1644.8,
+      "sigma": 120.5,
+      "result": "o"
+     },
+     {
+      "k": 34,
+      "mu": 1659.5,
+      "sigma": 103.2,
+      "result": "f"
+     },
+     {
+      "k": 35,
+      "mu": 1626.0,
+      "sigma": 91.7,
+      "result": "o"
+     },
+     {
+      "k": 36,
+      "mu": 1604.1,
+      "sigma": 83.4,
+      "result": "o"
+     },
+     {
+      "k": 37,
+      "mu": 1662.3,
+      "sigma": 92.7,
+      "result": "w3"
+     },
+     {
+      "k": 47,
+      "mu": 1671.0,
+      "sigma": 145.7,
+      "result": "f"
+     }
+    ],
+    "rank": 19,
+    "prev_rank": 23,
+    "prev_mu": 1638.1
    },
    {
     "name": "Quickracer10",
-    "mu": 1716.7,
-    "sigma": 99.5,
-    "apps": 35,
+    "mu": 1670.2,
+    "sigma": 92.6,
+    "apps": 36,
     "wins": 26,
     "w1": 5,
     "w2": 9,
@@ -17957,375 +18860,21 @@
       "mu": 1716.7,
       "sigma": 99.5,
       "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1670.2,
+      "sigma": 92.6,
+      "result": "o"
      }
     ],
-    "rank": 13,
-    "prev_rank": 12,
-    "prev_mu": 1722.2
-   },
-   {
-    "name": "Linzi",
-    "mu": 1714.2,
-    "sigma": 248.6,
-    "apps": 8,
-    "wins": 6,
-    "w1": 1,
-    "w2": 0,
-    "w3": 2,
-    "w4": 1,
-    "w5": 2,
-    "finalist": 2,
-    "history": [
-     {
-      "k": 6,
-      "mu": 1763.8,
-      "sigma": 173.6,
-      "result": "w4"
-     },
-     {
-      "k": 7,
-      "mu": 1811.6,
-      "sigma": 131.1,
-      "result": "w3"
-     },
-     {
-      "k": 9,
-      "mu": 1803.5,
-      "sigma": 118.0,
-      "result": "w5"
-     },
-     {
-      "k": 15,
-      "mu": 1744.6,
-      "sigma": 133.0,
-      "result": "f"
-     },
-     {
-      "k": 19,
-      "mu": 1794.2,
-      "sigma": 132.9,
-      "result": "w3"
-     },
-     {
-      "k": 25,
-      "mu": 1959.6,
-      "sigma": 151.4,
-      "result": "w1"
-     },
-     {
-      "k": 29,
-      "mu": 1867.5,
-      "sigma": 140.1,
-      "result": "w5"
-     },
-     {
-      "k": 39,
-      "mu": 1741.9,
-      "sigma": 158.6,
-      "result": "f"
-     }
-    ],
-    "rank": 14,
+    "rank": 20,
     "prev_rank": 13,
-    "prev_mu": 1718.6
-   },
-   {
-    "name": "Tommygaming",
-    "mu": 1703.6,
-    "sigma": 105.6,
-    "apps": 13,
-    "wins": 4,
-    "w1": 0,
-    "w2": 1,
-    "w3": 0,
-    "w4": 3,
-    "w5": 0,
-    "finalist": 1,
-    "history": [
-     {
-      "k": 12,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 14,
-      "mu": 1500.0,
-      "sigma": 137.2,
-      "result": "o"
-     },
-     {
-      "k": 15,
-      "mu": 1500.0,
-      "sigma": 113.2,
-      "result": "o"
-     },
-     {
-      "k": 16,
-      "mu": 1500.0,
-      "sigma": 98.5,
-      "result": "o"
-     },
-     {
-      "k": 22,
-      "mu": 1678.0,
-      "sigma": 142.6,
-      "result": "w4"
-     },
-     {
-      "k": 23,
-      "mu": 1685.4,
-      "sigma": 116.1,
-      "result": "f"
-     },
-     {
-      "k": 27,
-      "mu": 1800.6,
-      "sigma": 135.3,
-      "result": "w2"
-     },
-     {
-      "k": 36,
-      "mu": 1597.7,
-      "sigma": 158.2,
-      "result": "o"
-     },
-     {
-      "k": 39,
-      "mu": 1549.7,
-      "sigma": 137.1,
-      "result": "o"
-     },
-     {
-      "k": 42,
-      "mu": 1530.9,
-      "sigma": 121.0,
-      "result": "o"
-     },
-     {
-      "k": 43,
-      "mu": 1522.6,
-      "sigma": 103.6,
-      "result": "o"
-     },
-     {
-      "k": 45,
-      "mu": 1647.1,
-      "sigma": 123.5,
-      "result": "w4"
-     },
-     {
-      "k": 46,
-      "mu": 1703.6,
-      "sigma": 105.6,
-      "result": "w4"
-     }
-    ],
-    "rank": 15,
-    "prev_rank": 23,
-    "prev_mu": 1647.1
-   },
-   {
-    "name": "Sandals",
-    "mu": 1678.6,
-    "sigma": 225.1,
-    "apps": 13,
-    "wins": 8,
-    "w1": 0,
-    "w2": 1,
-    "w3": 4,
-    "w4": 2,
-    "w5": 1,
-    "finalist": 4,
-    "history": [
-     {
-      "k": 5,
-      "mu": 1782.7,
-      "sigma": 173.6,
-      "result": "w3"
-     },
-     {
-      "k": 9,
-      "mu": 1825.4,
-      "sigma": 147.6,
-      "result": "w3"
-     },
-     {
-      "k": 12,
-      "mu": 1771.6,
-      "sigma": 126.2,
-      "result": "f"
-     },
-     {
-      "k": 13,
-      "mu": 1801.0,
-      "sigma": 106.7,
-      "result": "w3"
-     },
-     {
-      "k": 15,
-      "mu": 1816.6,
-      "sigma": 104.0,
-      "result": "w3"
-     },
-     {
-      "k": 23,
-      "mu": 1814.2,
-      "sigma": 139.2,
-      "result": "w4"
-     },
-     {
-      "k": 28,
-      "mu": 1869.6,
-      "sigma": 141.2,
-      "result": "w2"
-     },
-     {
-      "k": 29,
-      "mu": 1813.2,
-      "sigma": 115.3,
-      "result": "f"
-     },
-     {
-      "k": 31,
-      "mu": 1822.4,
-      "sigma": 99.9,
-      "result": "w4"
-     },
-     {
-      "k": 32,
-      "mu": 1817.9,
-      "sigma": 89.4,
-      "result": "w5"
-     },
-     {
-      "k": 33,
-      "mu": 1728.9,
-      "sigma": 105.8,
-      "result": "o"
-     },
-     {
-      "k": 34,
-      "mu": 1722.6,
-      "sigma": 93.6,
-      "result": "f"
-     },
-     {
-      "k": 37,
-      "mu": 1709.9,
-      "sigma": 105.1,
-      "result": "f"
-     }
-    ],
-    "rank": 16,
-    "prev_rank": 15,
-    "prev_mu": 1682.3
-   },
-   {
-    "name": "Quickracer",
-    "mu": 1677.6,
-    "sigma": 350,
-    "apps": 1,
-    "wins": 1,
-    "w1": 0,
-    "w2": 0,
-    "w3": 1,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 0,
-    "history": [
-     {
-      "k": 21,
-      "mu": 1782.7,
-      "sigma": 173.6,
-      "result": "w3"
-     }
-    ],
-    "rank": 17,
-    "prev_rank": 16,
-    "prev_mu": 1681.3
-   },
-   {
-    "name": "Sterben",
-    "mu": 1675.6,
-    "sigma": 141.7,
-    "apps": 10,
-    "wins": 6,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 2,
-    "w5": 4,
-    "finalist": 3,
-    "history": [
-     {
-      "k": 19,
-      "mu": 1726.2,
-      "sigma": 173.6,
-      "result": "w5"
-     },
-     {
-      "k": 22,
-      "mu": 1758.5,
-      "sigma": 137.2,
-      "result": "w5"
-     },
-     {
-      "k": 25,
-      "mu": 1769.6,
-      "sigma": 128.3,
-      "result": "w5"
-     },
-     {
-      "k": 26,
-      "mu": 1749.3,
-      "sigma": 108.0,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1713.8,
-      "sigma": 135.0,
-      "result": "f"
-     },
-     {
-      "k": 36,
-      "mu": 1763.9,
-      "sigma": 127.3,
-      "result": "w4"
-     },
-     {
-      "k": 38,
-      "mu": 1789.3,
-      "sigma": 115.9,
-      "result": "w4"
-     },
-     {
-      "k": 39,
-      "mu": 1766.9,
-      "sigma": 100.3,
-      "result": "f"
-     },
-     {
-      "k": 42,
-      "mu": 1771.1,
-      "sigma": 99.9,
-      "result": "w5"
-     },
-     {
-      "k": 44,
-      "mu": 1682.9,
-      "sigma": 111.7,
-      "result": "o"
-     }
-    ],
-    "rank": 18,
-    "prev_rank": 17,
-    "prev_mu": 1679.2
+    "prev_mu": 1716.7
    },
    {
     "name": "schmxrg",
-    "mu": 1649.4,
+    "mu": 1646.4,
     "sigma": 350,
     "apps": 2,
     "wins": 2,
@@ -18349,74 +18898,14 @@
       "result": "w5"
      }
     ],
-    "rank": 19,
+    "rank": 21,
     "prev_rank": 19,
-    "prev_mu": 1652.4
-   },
-   {
-    "name": "Azalea",
-    "mu": 1647.8,
-    "sigma": 176.4,
-    "apps": 3,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 2,
-    "history": [
-     {
-      "k": 33,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 41,
-      "mu": 1626.9,
-      "sigma": 159.3,
-      "result": "f"
-     },
-     {
-      "k": 43,
-      "mu": 1657.0,
-      "sigma": 131.4,
-      "result": "f"
-     }
-    ],
-    "rank": 20,
-    "prev_rank": 20,
-    "prev_mu": 1650.8
+    "prev_mu": 1649.4
    },
    {
     "name": "B_ES",
-    "mu": 1647.8,
-    "sigma": 188.6,
-    "apps": 1,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 1,
-    "history": [
-     {
-      "k": 45,
-      "mu": 1650.8,
-      "sigma": 173.6,
-      "result": "f"
-     }
-    ],
-    "rank": 21,
-    "prev_rank": 21,
-    "prev_mu": 1650.8
-   },
-   {
-    "name": "LKat",
-    "mu": 1647.8,
-    "sigma": 188.6,
+    "mu": 1644.8,
+    "sigma": 203.6,
     "apps": 1,
     "wins": 0,
     "w1": 0,
@@ -18434,186 +18923,12 @@
      }
     ],
     "rank": 22,
-    "prev_rank": 22,
-    "prev_mu": 1650.8
-   },
-   {
-    "name": "rtube",
-    "mu": 1638.1,
-    "sigma": 212.7,
-    "apps": 20,
-    "wins": 9,
-    "w1": 0,
-    "w2": 0,
-    "w3": 3,
-    "w4": 2,
-    "w5": 4,
-    "finalist": 5,
-    "history": [
-     {
-      "k": 1,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 3,
-      "mu": 1594.2,
-      "sigma": 137.2,
-      "result": "f"
-     },
-     {
-      "k": 6,
-      "mu": 1635.5,
-      "sigma": 128.3,
-      "result": "f"
-     },
-     {
-      "k": 7,
-      "mu": 1701.0,
-      "sigma": 110.5,
-      "result": "w4"
-     },
-     {
-      "k": 8,
-      "mu": 1741.7,
-      "sigma": 96.7,
-      "result": "w3"
-     },
-     {
-      "k": 9,
-      "mu": 1686.2,
-      "sigma": 95.9,
-      "result": "o"
-     },
-     {
-      "k": 11,
-      "mu": 1707.4,
-      "sigma": 86.5,
-      "result": "w5"
-     },
-     {
-      "k": 13,
-      "mu": 1723.1,
-      "sigma": 90.5,
-      "result": "w5"
-     },
-     {
-      "k": 14,
-      "mu": 1736.2,
-      "sigma": 82.4,
-      "result": "w5"
-     },
-     {
-      "k": 16,
-      "mu": 1759.0,
-      "sigma": 87.6,
-      "result": "w3"
-     },
-     {
-      "k": 18,
-      "mu": 1687.7,
-      "sigma": 102.1,
-      "result": "o"
-     },
-     {
-      "k": 19,
-      "mu": 1690.2,
-      "sigma": 90.9,
-      "result": "f"
-     },
-     {
-      "k": 25,
-      "mu": 1738.8,
-      "sigma": 120.5,
-      "result": "w4"
-     },
-     {
-      "k": 27,
-      "mu": 1754.8,
-      "sigma": 112.2,
-      "result": "w5"
-     },
-     {
-      "k": 28,
-      "mu": 1741.7,
-      "sigma": 97.8,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1644.8,
-      "sigma": 120.5,
-      "result": "o"
-     },
-     {
-      "k": 34,
-      "mu": 1659.5,
-      "sigma": 103.2,
-      "result": "f"
-     },
-     {
-      "k": 35,
-      "mu": 1626.0,
-      "sigma": 91.7,
-      "result": "o"
-     },
-     {
-      "k": 36,
-      "mu": 1604.1,
-      "sigma": 83.4,
-      "result": "o"
-     },
-     {
-      "k": 37,
-      "mu": 1662.3,
-      "sigma": 92.7,
-      "result": "w3"
-     }
-    ],
-    "rank": 23,
-    "prev_rank": 24,
-    "prev_mu": 1640.9
-   },
-   {
-    "name": "M4rv",
-    "mu": 1633.9,
-    "sigma": 334.4,
-    "apps": 3,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 2,
-    "history": [
-     {
-      "k": 15,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 26,
-      "mu": 1640.9,
-      "sigma": 167.8,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1670.6,
-      "sigma": 154.4,
-      "result": "f"
-     }
-    ],
-    "rank": 24,
-    "prev_rank": 25,
-    "prev_mu": 1636.6
+    "prev_rank": 21,
+    "prev_mu": 1647.8
    },
    {
     "name": "Orthros",
-    "mu": 1630.8,
+    "mu": 1628.2,
     "sigma": 350,
     "apps": 2,
     "wins": 0,
@@ -18637,79 +18952,13 @@
       "result": "f"
      }
     ],
-    "rank": 25,
-    "prev_rank": 26,
-    "prev_mu": 1633.5
-   },
-   {
-    "name": "Murrl",
-    "mu": 1626.6,
-    "sigma": 151.0,
-    "apps": 8,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 6,
-    "history": [
-     {
-      "k": 17,
-      "mu": 1650.8,
-      "sigma": 173.6,
-      "result": "f"
-     },
-     {
-      "k": 18,
-      "mu": 1671.9,
-      "sigma": 131.1,
-      "result": "f"
-     },
-     {
-      "k": 22,
-      "mu": 1678.8,
-      "sigma": 125.5,
-      "result": "f"
-     },
-     {
-      "k": 26,
-      "mu": 1681.7,
-      "sigma": 129.7,
-      "result": "f"
-     },
-     {
-      "k": 34,
-      "mu": 1572.9,
-      "sigma": 147.9,
-      "result": "o"
-     },
-     {
-      "k": 38,
-      "mu": 1535.5,
-      "sigma": 138.8,
-      "result": "o"
-     },
-     {
-      "k": 41,
-      "mu": 1596.2,
-      "sigma": 121.9,
-      "result": "f"
-     },
-     {
-      "k": 44,
-      "mu": 1631.8,
-      "sigma": 121.0,
-      "result": "f"
-     }
-    ],
-    "rank": 26,
-    "prev_rank": 28,
-    "prev_mu": 1629.2
+    "rank": 23,
+    "prev_rank": 25,
+    "prev_mu": 1630.8
    },
    {
     "name": "Pants",
-    "mu": 1622.1,
+    "mu": 1619.6,
     "sigma": 350,
     "apps": 2,
     "wins": 1,
@@ -18733,13 +18982,13 @@
       "result": "w5"
      }
     ],
-    "rank": 27,
-    "prev_rank": 29,
-    "prev_mu": 1624.6
+    "rank": 24,
+    "prev_rank": 27,
+    "prev_mu": 1622.1
    },
    {
     "name": "An Actual g00se",
-    "mu": 1620.6,
+    "mu": 1618.2,
     "sigma": 350,
     "apps": 2,
     "wins": 0,
@@ -18763,13 +19012,13 @@
       "result": "f"
      }
     ],
-    "rank": 28,
-    "prev_rank": 30,
-    "prev_mu": 1623.1
+    "rank": 25,
+    "prev_rank": 28,
+    "prev_mu": 1620.6
    },
    {
     "name": "Renergy",
-    "mu": 1618.3,
+    "mu": 1615.9,
     "sigma": 350,
     "apps": 1,
     "wins": 0,
@@ -18787,92 +19036,14 @@
       "result": "f"
      }
     ],
-    "rank": 29,
-    "prev_rank": 31,
-    "prev_mu": 1620.7
-   },
-   {
-    "name": "brrryy",
-    "mu": 1612.9,
-    "sigma": 125.3,
-    "apps": 10,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 5,
-    "history": [
-     {
-      "k": 16,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 18,
-      "mu": 1500.0,
-      "sigma": 137.2,
-      "result": "o"
-     },
-     {
-      "k": 26,
-      "mu": 1612.7,
-      "sigma": 150.1,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1656.7,
-      "sigma": 149.5,
-      "result": "f"
-     },
-     {
-      "k": 35,
-      "mu": 1591.6,
-      "sigma": 127.1,
-      "result": "o"
-     },
-     {
-      "k": 36,
-      "mu": 1622.8,
-      "sigma": 107.2,
-      "result": "f"
-     },
-     {
-      "k": 37,
-      "mu": 1595.4,
-      "sigma": 94.5,
-      "result": "o"
-     },
-     {
-      "k": 41,
-      "mu": 1566.0,
-      "sigma": 105.7,
-      "result": "o"
-     },
-     {
-      "k": 42,
-      "mu": 1595.3,
-      "sigma": 93.5,
-      "result": "f"
-     },
-     {
-      "k": 44,
-      "mu": 1617.6,
-      "sigma": 95.3,
-      "result": "f"
-     }
-    ],
-    "rank": 30,
-    "prev_rank": 32,
-    "prev_mu": 1615.2
+    "rank": 26,
+    "prev_rank": 29,
+    "prev_mu": 1618.3
    },
    {
     "name": "Noweki",
-    "mu": 1600.8,
-    "sigma": 131.1,
+    "mu": 1598.8,
+    "sigma": 146.1,
     "apps": 5,
     "wins": 1,
     "w1": 0,
@@ -18913,13 +19084,13 @@
       "result": "o"
      }
     ],
-    "rank": 31,
-    "prev_rank": 18,
-    "prev_mu": 1676.9
+    "rank": 27,
+    "prev_rank": 31,
+    "prev_mu": 1600.8
    },
    {
     "name": "dlwldms",
-    "mu": 1600.7,
+    "mu": 1598.6,
     "sigma": 350,
     "apps": 1,
     "wins": 0,
@@ -18937,14 +19108,14 @@
       "result": "f"
      }
     ],
-    "rank": 32,
-    "prev_rank": 33,
-    "prev_mu": 1602.7
+    "rank": 28,
+    "prev_rank": 32,
+    "prev_mu": 1600.7
    },
    {
     "name": "ping",
-    "mu": 1591.4,
-    "sigma": 161.0,
+    "mu": 1589.6,
+    "sigma": 176.0,
     "apps": 11,
     "wins": 1,
     "w1": 0,
@@ -19021,14 +19192,14 @@
       "result": "o"
      }
     ],
-    "rank": 33,
-    "prev_rank": 34,
-    "prev_mu": 1593.3
+    "rank": 29,
+    "prev_rank": 33,
+    "prev_mu": 1591.4
    },
    {
     "name": "MALIYO",
-    "mu": 1589.2,
-    "sigma": 80,
+    "mu": 1587.4,
+    "sigma": 95,
     "apps": 9,
     "wins": 0,
     "w1": 0,
@@ -19093,13 +19264,13 @@
       "result": "f"
      }
     ],
-    "rank": 34,
-    "prev_rank": 40,
-    "prev_mu": 1568.1
+    "rank": 30,
+    "prev_rank": 34,
+    "prev_mu": 1589.2
    },
    {
     "name": "readfreak7",
-    "mu": 1586.5,
+    "mu": 1584.8,
     "sigma": 350,
     "apps": 2,
     "wins": 0,
@@ -19123,13 +19294,211 @@
       "result": "f"
      }
     ],
-    "rank": 35,
+    "rank": 31,
     "prev_rank": 35,
-    "prev_mu": 1588.3
+    "prev_mu": 1586.5
+   },
+   {
+    "name": "Azalea",
+    "mu": 1583.1,
+    "sigma": 132.3,
+    "apps": 4,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 2,
+    "history": [
+     {
+      "k": 33,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 41,
+      "mu": 1626.9,
+      "sigma": 159.3,
+      "result": "f"
+     },
+     {
+      "k": 43,
+      "mu": 1657.0,
+      "sigma": 131.4,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1583.1,
+      "sigma": 132.3,
+      "result": "o"
+     }
+    ],
+    "rank": 32,
+    "prev_rank": 20,
+    "prev_mu": 1647.8
+   },
+   {
+    "name": "brrryy",
+    "mu": 1581.1,
+    "sigma": 106.2,
+    "apps": 11,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 5,
+    "history": [
+     {
+      "k": 16,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 18,
+      "mu": 1500.0,
+      "sigma": 137.2,
+      "result": "o"
+     },
+     {
+      "k": 26,
+      "mu": 1612.7,
+      "sigma": 150.1,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1656.7,
+      "sigma": 149.5,
+      "result": "f"
+     },
+     {
+      "k": 35,
+      "mu": 1591.6,
+      "sigma": 127.1,
+      "result": "o"
+     },
+     {
+      "k": 36,
+      "mu": 1622.8,
+      "sigma": 107.2,
+      "result": "f"
+     },
+     {
+      "k": 37,
+      "mu": 1595.4,
+      "sigma": 94.5,
+      "result": "o"
+     },
+     {
+      "k": 41,
+      "mu": 1566.0,
+      "sigma": 105.7,
+      "result": "o"
+     },
+     {
+      "k": 42,
+      "mu": 1595.3,
+      "sigma": 93.5,
+      "result": "f"
+     },
+     {
+      "k": 44,
+      "mu": 1617.6,
+      "sigma": 95.3,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1581.1,
+      "sigma": 106.2,
+      "result": "o"
+     }
+    ],
+    "rank": 33,
+    "prev_rank": 30,
+    "prev_mu": 1612.9
+   },
+   {
+    "name": "Murrl",
+    "mu": 1580.6,
+    "sigma": 120.5,
+    "apps": 9,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 6,
+    "history": [
+     {
+      "k": 17,
+      "mu": 1650.8,
+      "sigma": 173.6,
+      "result": "f"
+     },
+     {
+      "k": 18,
+      "mu": 1671.9,
+      "sigma": 131.1,
+      "result": "f"
+     },
+     {
+      "k": 22,
+      "mu": 1678.8,
+      "sigma": 125.5,
+      "result": "f"
+     },
+     {
+      "k": 26,
+      "mu": 1681.7,
+      "sigma": 129.7,
+      "result": "f"
+     },
+     {
+      "k": 34,
+      "mu": 1572.9,
+      "sigma": 147.9,
+      "result": "o"
+     },
+     {
+      "k": 38,
+      "mu": 1535.5,
+      "sigma": 138.8,
+      "result": "o"
+     },
+     {
+      "k": 41,
+      "mu": 1596.2,
+      "sigma": 121.9,
+      "result": "f"
+     },
+     {
+      "k": 44,
+      "mu": 1631.8,
+      "sigma": 121.0,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1580.6,
+      "sigma": 120.5,
+      "result": "o"
+     }
+    ],
+    "rank": 34,
+    "prev_rank": 26,
+    "prev_mu": 1626.6
    },
    {
     "name": "Jakie",
-    "mu": 1574.3,
+    "mu": 1572.9,
     "sigma": 350,
     "apps": 1,
     "wins": 0,
@@ -19147,13 +19516,13 @@
       "result": "f"
      }
     ],
-    "rank": 36,
+    "rank": 35,
     "prev_rank": 36,
-    "prev_mu": 1575.9
+    "prev_mu": 1574.3
    },
    {
     "name": "N/A",
-    "mu": 1571.4,
+    "mu": 1570.0,
     "sigma": 350,
     "apps": 1,
     "wins": 0,
@@ -19171,13 +19540,13 @@
       "result": "f"
      }
     ],
-    "rank": 37,
+    "rank": 36,
     "prev_rank": 37,
-    "prev_mu": 1572.9
+    "prev_mu": 1571.4
    },
    {
     "name": "jandje",
-    "mu": 1570.0,
+    "mu": 1568.6,
     "sigma": 350,
     "apps": 1,
     "wins": 0,
@@ -19195,13 +19564,13 @@
       "result": "f"
      }
     ],
-    "rank": 38,
+    "rank": 37,
     "prev_rank": 38,
-    "prev_mu": 1571.4
+    "prev_mu": 1570.0
    },
    {
     "name": "XpERt",
-    "mu": 1569.6,
+    "mu": 1568.2,
     "sigma": 350,
     "apps": 4,
     "wins": 1,
@@ -19237,14 +19606,14 @@
       "result": "f"
      }
     ],
-    "rank": 39,
+    "rank": 38,
     "prev_rank": 39,
-    "prev_mu": 1571.0
+    "prev_mu": 1569.6
    },
    {
     "name": "MackCheesy",
-    "mu": 1565.6,
-    "sigma": 142.6,
+    "mu": 1564.3,
+    "sigma": 157.6,
     "apps": 11,
     "wins": 2,
     "w1": 0,
@@ -19321,14 +19690,14 @@
       "result": "o"
      }
     ],
-    "rank": 40,
-    "prev_rank": 27,
-    "prev_mu": 1633.3
+    "rank": 39,
+    "prev_rank": 40,
+    "prev_mu": 1565.6
    },
    {
     "name": "agix",
-    "mu": 1557.0,
-    "sigma": 80,
+    "mu": 1555.8,
+    "sigma": 95,
     "apps": 24,
     "wins": 0,
     "w1": 0,
@@ -19483,13 +19852,13 @@
       "result": "f"
      }
     ],
-    "rank": 41,
-    "prev_rank": 47,
-    "prev_mu": 1534.1
+    "rank": 40,
+    "prev_rank": 41,
+    "prev_mu": 1557.0
    },
    {
     "name": "Hawk",
-    "mu": 1555.3,
+    "mu": 1554.2,
     "sigma": 350,
     "apps": 2,
     "wins": 1,
@@ -19513,116 +19882,14 @@
       "result": "o"
      }
     ],
-    "rank": 42,
+    "rank": 41,
     "prev_rank": 42,
-    "prev_mu": 1556.4
-   },
-   {
-    "name": "Hi Im Yolo",
-    "mu": 1548.6,
-    "sigma": 136.2,
-    "apps": 14,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 4,
-    "history": [
-     {
-      "k": 1,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 4,
-      "mu": 1500.0,
-      "sigma": 142.7,
-      "result": "o"
-     },
-     {
-      "k": 6,
-      "mu": 1500.0,
-      "sigma": 123.8,
-      "result": "o"
-     },
-     {
-      "k": 7,
-      "mu": 1500.0,
-      "sigma": 105.3,
-      "result": "o"
-     },
-     {
-      "k": 8,
-      "mu": 1500.0,
-      "sigma": 93.2,
-      "result": "o"
-     },
-     {
-      "k": 9,
-      "mu": 1500.0,
-      "sigma": 84.5,
-      "result": "o"
-     },
-     {
-      "k": 26,
-      "mu": 1636.9,
-      "sigma": 165.4,
-      "result": "f"
-     },
-     {
-      "k": 31,
-      "mu": 1666.2,
-      "sigma": 145.0,
-      "result": "f"
-     },
-     {
-      "k": 33,
-      "mu": 1677.4,
-      "sigma": 124.9,
-      "result": "f"
-     },
-     {
-      "k": 35,
-      "mu": 1616.7,
-      "sigma": 114.7,
-      "result": "o"
-     },
-     {
-      "k": 36,
-      "mu": 1587.8,
-      "sigma": 99.5,
-      "result": "o"
-     },
-     {
-      "k": 37,
-      "mu": 1610.1,
-      "sigma": 89.1,
-      "result": "f"
-     },
-     {
-      "k": 39,
-      "mu": 1584.9,
-      "sigma": 92.3,
-      "result": "o"
-     },
-     {
-      "k": 45,
-      "mu": 1549.6,
-      "sigma": 121.2,
-      "result": "o"
-     }
-    ],
-    "rank": 43,
-    "prev_rank": 43,
-    "prev_mu": 1549.6
+    "prev_mu": 1555.3
    },
    {
     "name": "R0nanC",
-    "mu": 1542.7,
-    "sigma": 324.3,
+    "mu": 1541.8,
+    "sigma": 339.3,
     "apps": 5,
     "wins": 1,
     "w1": 0,
@@ -19663,14 +19930,14 @@
       "result": "o"
      }
     ],
-    "rank": 44,
-    "prev_rank": 45,
-    "prev_mu": 1543.5
+    "rank": 42,
+    "prev_rank": 44,
+    "prev_mu": 1542.7
    },
    {
     "name": "JobW",
-    "mu": 1541.3,
-    "sigma": 122.0,
+    "mu": 1540.4,
+    "sigma": 137.0,
     "apps": 19,
     "wins": 5,
     "w1": 1,
@@ -19795,91 +20062,13 @@
       "result": "o"
      }
     ],
-    "rank": 45,
-    "prev_rank": 41,
-    "prev_mu": 1565.7
-   },
-   {
-    "name": "PlusMicron",
-    "mu": 1538.9,
-    "sigma": 85.8,
-    "apps": 10,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 2,
-    "history": [
-     {
-      "k": 33,
-      "mu": 1500.0,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 34,
-      "mu": 1500.0,
-      "sigma": 131.1,
-      "result": "o"
-     },
-     {
-      "k": 35,
-      "mu": 1500.0,
-      "sigma": 109.7,
-      "result": "o"
-     },
-     {
-      "k": 37,
-      "mu": 1556.0,
-      "sigma": 105.8,
-      "result": "f"
-     },
-     {
-      "k": 38,
-      "mu": 1543.7,
-      "sigma": 93.5,
-      "result": "o"
-     },
-     {
-      "k": 39,
-      "mu": 1535.9,
-      "sigma": 84.7,
-      "result": "o"
-     },
-     {
-      "k": 42,
-      "mu": 1528.2,
-      "sigma": 89.2,
-      "result": "o"
-     },
-     {
-      "k": 43,
-      "mu": 1523.5,
-      "sigma": 81.5,
-      "result": "o"
-     },
-     {
-      "k": 44,
-      "mu": 1548.6,
-      "sigma": 80,
-      "result": "f"
-     },
-     {
-      "k": 46,
-      "mu": 1538.9,
-      "sigma": 85.8,
-      "result": "o"
-     }
-    ],
-    "rank": 46,
-    "prev_rank": 44,
-    "prev_mu": 1547.6
+    "rank": 43,
+    "prev_rank": 45,
+    "prev_mu": 1541.3
    },
    {
     "name": "Lazy_Echidna",
-    "mu": 1536.0,
+    "mu": 1535.3,
     "sigma": 350,
     "apps": 14,
     "wins": 0,
@@ -19975,14 +20164,248 @@
       "result": "f"
      }
     ],
+    "rank": 44,
+    "prev_rank": 47,
+    "prev_mu": 1536.0
+   },
+   {
+    "name": "M4rv",
+    "mu": 1535.3,
+    "sigma": 171.6,
+    "apps": 4,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 2,
+    "history": [
+     {
+      "k": 15,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 26,
+      "mu": 1640.9,
+      "sigma": 167.8,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1670.6,
+      "sigma": 154.4,
+      "result": "f"
+     },
+     {
+      "k": 47,
+      "mu": 1535.3,
+      "sigma": 171.6,
+      "result": "o"
+     }
+    ],
+    "rank": 45,
+    "prev_rank": 24,
+    "prev_mu": 1633.9
+   },
+   {
+    "name": "Hi Im Yolo",
+    "mu": 1533.2,
+    "sigma": 112.6,
+    "apps": 15,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 4,
+    "history": [
+     {
+      "k": 1,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 4,
+      "mu": 1500.0,
+      "sigma": 142.7,
+      "result": "o"
+     },
+     {
+      "k": 6,
+      "mu": 1500.0,
+      "sigma": 123.8,
+      "result": "o"
+     },
+     {
+      "k": 7,
+      "mu": 1500.0,
+      "sigma": 105.3,
+      "result": "o"
+     },
+     {
+      "k": 8,
+      "mu": 1500.0,
+      "sigma": 93.2,
+      "result": "o"
+     },
+     {
+      "k": 9,
+      "mu": 1500.0,
+      "sigma": 84.5,
+      "result": "o"
+     },
+     {
+      "k": 26,
+      "mu": 1636.9,
+      "sigma": 165.4,
+      "result": "f"
+     },
+     {
+      "k": 31,
+      "mu": 1666.2,
+      "sigma": 145.0,
+      "result": "f"
+     },
+     {
+      "k": 33,
+      "mu": 1677.4,
+      "sigma": 124.9,
+      "result": "f"
+     },
+     {
+      "k": 35,
+      "mu": 1616.7,
+      "sigma": 114.7,
+      "result": "o"
+     },
+     {
+      "k": 36,
+      "mu": 1587.8,
+      "sigma": 99.5,
+      "result": "o"
+     },
+     {
+      "k": 37,
+      "mu": 1610.1,
+      "sigma": 89.1,
+      "result": "f"
+     },
+     {
+      "k": 39,
+      "mu": 1584.9,
+      "sigma": 92.3,
+      "result": "o"
+     },
+     {
+      "k": 45,
+      "mu": 1549.6,
+      "sigma": 121.2,
+      "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1533.2,
+      "sigma": 112.6,
+      "result": "o"
+     }
+    ],
+    "rank": 46,
+    "prev_rank": 43,
+    "prev_mu": 1548.6
+   },
+   {
+    "name": "PlusMicron",
+    "mu": 1532.8,
+    "sigma": 80,
+    "apps": 11,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 2,
+    "history": [
+     {
+      "k": 33,
+      "mu": 1500.0,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 34,
+      "mu": 1500.0,
+      "sigma": 131.1,
+      "result": "o"
+     },
+     {
+      "k": 35,
+      "mu": 1500.0,
+      "sigma": 109.7,
+      "result": "o"
+     },
+     {
+      "k": 37,
+      "mu": 1556.0,
+      "sigma": 105.8,
+      "result": "f"
+     },
+     {
+      "k": 38,
+      "mu": 1543.7,
+      "sigma": 93.5,
+      "result": "o"
+     },
+     {
+      "k": 39,
+      "mu": 1535.9,
+      "sigma": 84.7,
+      "result": "o"
+     },
+     {
+      "k": 42,
+      "mu": 1528.2,
+      "sigma": 89.2,
+      "result": "o"
+     },
+     {
+      "k": 43,
+      "mu": 1523.5,
+      "sigma": 81.5,
+      "result": "o"
+     },
+     {
+      "k": 44,
+      "mu": 1548.6,
+      "sigma": 80,
+      "result": "f"
+     },
+     {
+      "k": 46,
+      "mu": 1538.9,
+      "sigma": 85.8,
+      "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1532.8,
+      "sigma": 80,
+      "result": "o"
+     }
+    ],
     "rank": 47,
     "prev_rank": 46,
-    "prev_mu": 1536.8
+    "prev_mu": 1538.9
    },
    {
     "name": "graysonvitek88",
-    "mu": 1524.8,
-    "sigma": 279.9,
+    "mu": 1524.3,
+    "sigma": 294.9,
     "apps": 3,
     "wins": 0,
     "w1": 0,
@@ -20013,12 +20436,12 @@
     ],
     "rank": 48,
     "prev_rank": 48,
-    "prev_mu": 1525.3
+    "prev_mu": 1524.8
    },
    {
     "name": "AndMe",
-    "mu": 1523.8,
-    "sigma": 131.4,
+    "mu": 1523.4,
+    "sigma": 146.4,
     "apps": 16,
     "wins": 1,
     "w1": 0,
@@ -20127,11 +20550,11 @@
     ],
     "rank": 49,
     "prev_rank": 49,
-    "prev_mu": 1524.3
+    "prev_mu": 1523.8
    },
    {
     "name": "Kaiser64",
-    "mu": 1522.0,
+    "mu": 1521.6,
     "sigma": 350,
     "apps": 3,
     "wins": 0,
@@ -20163,12 +20586,12 @@
     ],
     "rank": 50,
     "prev_rank": 50,
-    "prev_mu": 1522.5
+    "prev_mu": 1522.0
    },
    {
     "name": "Warsnac",
-    "mu": 1521.1,
-    "sigma": 150.3,
+    "mu": 1520.7,
+    "sigma": 165.3,
     "apps": 11,
     "wins": 1,
     "w1": 0,
@@ -20247,11 +20670,11 @@
     ],
     "rank": 51,
     "prev_rank": 51,
-    "prev_mu": 1521.5
+    "prev_mu": 1521.1
    },
    {
     "name": "palfly",
-    "mu": 1521.1,
+    "mu": 1520.6,
     "sigma": 350,
     "apps": 7,
     "wins": 0,
@@ -20307,12 +20730,12 @@
     ],
     "rank": 52,
     "prev_rank": 52,
-    "prev_mu": 1521.5
+    "prev_mu": 1521.1
    },
    {
     "name": "redal",
-    "mu": 1518.3,
-    "sigma": 146.8,
+    "mu": 1518.0,
+    "sigma": 161.8,
     "apps": 8,
     "wins": 0,
     "w1": 0,
@@ -20372,13 +20795,13 @@
      }
     ],
     "rank": 53,
-    "prev_rank": 54,
-    "prev_mu": 1518.7
+    "prev_rank": 53,
+    "prev_mu": 1518.3
    },
    {
     "name": "RadAbsRad",
-    "mu": 1516.7,
-    "sigma": 188.6,
+    "mu": 1516.4,
+    "sigma": 203.6,
     "apps": 4,
     "wins": 0,
     "w1": 0,
@@ -20414,13 +20837,13 @@
      }
     ],
     "rank": 54,
-    "prev_rank": 55,
-    "prev_mu": 1517.0
+    "prev_rank": 54,
+    "prev_mu": 1516.7
    },
    {
     "name": "St Nicholas",
-    "mu": 1514.3,
-    "sigma": 114.8,
+    "mu": 1514.0,
+    "sigma": 129.8,
     "apps": 17,
     "wins": 1,
     "w1": 0,
@@ -20534,49 +20957,13 @@
      }
     ],
     "rank": 55,
-    "prev_rank": 53,
-    "prev_mu": 1521.3
-   },
-   {
-    "name": "Redstony",
-    "mu": 1513.3,
-    "sigma": 146.1,
-    "apps": 3,
-    "wins": 0,
-    "w1": 0,
-    "w2": 0,
-    "w3": 0,
-    "w4": 0,
-    "w5": 0,
-    "finalist": 1,
-    "history": [
-     {
-      "k": 18,
-      "mu": 1650.8,
-      "sigma": 173.6,
-      "result": "f"
-     },
-     {
-      "k": 44,
-      "mu": 1523.8,
-      "sigma": 173.6,
-      "result": "o"
-     },
-     {
-      "k": 45,
-      "mu": 1513.6,
-      "sigma": 131.1,
-      "result": "o"
-     }
-    ],
-    "rank": 56,
-    "prev_rank": 56,
-    "prev_mu": 1513.6
+    "prev_rank": 55,
+    "prev_mu": 1514.3
    },
    {
     "name": "Shadynook",
-    "mu": 1510.1,
-    "sigma": 195.8,
+    "mu": 1509.9,
+    "sigma": 210.8,
     "apps": 15,
     "wins": 1,
     "w1": 0,
@@ -20677,14 +21064,56 @@
       "result": "o"
      }
     ],
-    "rank": 57,
+    "rank": 56,
     "prev_rank": 57,
-    "prev_mu": 1510.3
+    "prev_mu": 1510.1
+   },
+   {
+    "name": "Redstony",
+    "mu": 1508.7,
+    "sigma": 118.0,
+    "apps": 4,
+    "wins": 0,
+    "w1": 0,
+    "w2": 0,
+    "w3": 0,
+    "w4": 0,
+    "w5": 0,
+    "finalist": 1,
+    "history": [
+     {
+      "k": 18,
+      "mu": 1650.8,
+      "sigma": 173.6,
+      "result": "f"
+     },
+     {
+      "k": 44,
+      "mu": 1523.8,
+      "sigma": 173.6,
+      "result": "o"
+     },
+     {
+      "k": 45,
+      "mu": 1513.6,
+      "sigma": 131.1,
+      "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1508.7,
+      "sigma": 118.0,
+      "result": "o"
+     }
+    ],
+    "rank": 57,
+    "prev_rank": 56,
+    "prev_mu": 1513.3
    },
    {
     "name": "variableferret",
-    "mu": 1505.7,
-    "sigma": 118.9,
+    "mu": 1505.6,
+    "sigma": 133.9,
     "apps": 6,
     "wins": 0,
     "w1": 0,
@@ -20733,13 +21162,13 @@
     ],
     "rank": 58,
     "prev_rank": 58,
-    "prev_mu": 1508.8
+    "prev_mu": 1505.7
    },
    {
     "name": "Noxitu",
-    "mu": 1504.4,
+    "mu": 1503.8,
     "sigma": 80,
-    "apps": 15,
+    "apps": 16,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -20837,17 +21266,23 @@
       "mu": 1504.4,
       "sigma": 80,
       "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1503.8,
+      "sigma": 80,
+      "result": "o"
      }
     ],
     "rank": 59,
-    "prev_rank": 60,
-    "prev_mu": 1505.1
+    "prev_rank": 59,
+    "prev_mu": 1504.4
    },
    {
     "name": "DeeDeeNaNaNa",
-    "mu": 1504.3,
-    "sigma": 84.4,
-    "apps": 10,
+    "mu": 1503.6,
+    "sigma": 80,
+    "apps": 11,
     "wins": 0,
     "w1": 0,
     "w2": 0,
@@ -20915,11 +21350,17 @@
       "mu": 1504.3,
       "sigma": 84.4,
       "result": "o"
+     },
+     {
+      "k": 47,
+      "mu": 1503.6,
+      "sigma": 80,
+      "result": "o"
      }
     ],
     "rank": 60,
-    "prev_rank": 59,
-    "prev_mu": 1505.2
+    "prev_rank": 60,
+    "prev_mu": 1504.3
    }
   ]
  },
@@ -22010,20 +22451,21 @@
     43,
     44,
     45,
-    46
+    46,
+    47
    ],
    "current": true,
    "players": [
     {
      "name": "RoundNzt",
-     "points": 790,
-     "apps": 6,
-     "wins": 6,
+     "points": 830,
+     "apps": 7,
+     "wins": 7,
      "w1": 1,
      "w2": 3,
      "w3": 1,
      "w4": 1,
-     "w5": 0,
+     "w5": 1,
      "finalist": 0,
      "history": [
       {
@@ -22061,21 +22503,27 @@
        "result": "w3",
        "points": 100,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "w5",
+       "points": 40,
+       "counted": true
       }
      ],
      "rank": 1,
      "prev_rank": 1,
-     "prev_points": 690
+     "prev_points": 790
     },
     {
      "name": "ZOMAN",
-     "points": 710,
-     "apps": 5,
-     "wins": 5,
+     "points": 780,
+     "apps": 6,
+     "wins": 6,
      "w1": 2,
      "w2": 1,
      "w3": 1,
-     "w4": 1,
+     "w4": 2,
      "w5": 0,
      "finalist": 0,
      "history": [
@@ -22108,18 +22556,24 @@
        "result": "w2",
        "points": 140,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "w4",
+       "points": 70,
+       "counted": true
       }
      ],
      "rank": 2,
      "prev_rank": 2,
-     "prev_points": 570
+     "prev_points": 710
     },
     {
      "name": "Kernkob",
-     "points": 400,
-     "apps": 2,
-     "wins": 2,
-     "w1": 2,
+     "points": 600,
+     "apps": 3,
+     "wins": 3,
+     "w1": 3,
      "w2": 0,
      "w3": 0,
      "w4": 0,
@@ -22137,6 +22591,12 @@
        "result": "w1",
        "points": 200,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "w1",
+       "points": 200,
+       "counted": true
       }
      ],
      "rank": 3,
@@ -22145,15 +22605,15 @@
     },
     {
      "name": "Lexer",
-     "points": 330,
-     "apps": 5,
+     "points": 340,
+     "apps": 6,
      "wins": 3,
      "w1": 0,
      "w2": 1,
      "w3": 1,
      "w4": 1,
      "w5": 0,
-     "finalist": 2,
+     "finalist": 3,
      "history": [
       {
        "k": 41,
@@ -22184,6 +22644,12 @@
        "result": "f",
        "points": 10,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "f",
+       "points": 10,
+       "counted": true
       }
      ],
      "rank": 4,
@@ -22192,15 +22658,15 @@
     },
     {
      "name": "Minkus",
-     "points": 230,
-     "apps": 6,
+     "points": 240,
+     "apps": 7,
      "wins": 4,
      "w1": 0,
      "w2": 0,
      "w3": 1,
      "w4": 0,
      "w5": 3,
-     "finalist": 1,
+     "finalist": 2,
      "history": [
       {
        "k": 41,
@@ -22231,11 +22697,52 @@
        "result": "w5",
        "points": 40,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "f",
+       "points": 10,
+       "counted": true
       }
      ],
      "rank": 5,
      "prev_rank": 5,
-     "prev_points": 190
+     "prev_points": 230
+    },
+    {
+     "name": "microways",
+     "points": 220,
+     "apps": 3,
+     "wins": 2,
+     "w1": 0,
+     "w2": 1,
+     "w3": 0,
+     "w4": 1,
+     "w5": 0,
+     "finalist": 1,
+     "history": [
+      {
+       "k": 42,
+       "result": "w4",
+       "points": 70,
+       "counted": true
+      },
+      {
+       "k": 43,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      },
+      {
+       "k": 47,
+       "result": "w2",
+       "points": 140,
+       "counted": true
+      }
+     ],
+     "rank": 6,
+     "prev_rank": 11,
+     "prev_points": 80
     },
     {
      "name": "justMaki",
@@ -22256,9 +22763,50 @@
        "counted": true
       }
      ],
-     "rank": 6,
-     "prev_rank": null,
-     "prev_points": null
+     "rank": 7,
+     "prev_rank": 6,
+     "prev_points": 200
+    },
+    {
+     "name": "JakeAdjacent",
+     "points": 160,
+     "apps": 4,
+     "wins": 2,
+     "w1": 0,
+     "w2": 0,
+     "w3": 1,
+     "w4": 0,
+     "w5": 1,
+     "finalist": 2,
+     "history": [
+      {
+       "k": 41,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      },
+      {
+       "k": 43,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      },
+      {
+       "k": 45,
+       "result": "w5",
+       "points": 40,
+       "counted": true
+      },
+      {
+       "k": 47,
+       "result": "w3",
+       "points": 100,
+       "counted": true
+      }
+     ],
+     "rank": 8,
+     "prev_rank": 12,
+     "prev_points": 60
     },
     {
      "name": "Stick",
@@ -22297,14 +22845,14 @@
        "counted": true
       }
      ],
-     "rank": 7,
-     "prev_rank": 6,
-     "prev_points": 150
+     "rank": 9,
+     "prev_rank": 7,
+     "prev_points": 160
     },
     {
      "name": "Quickracer10",
      "points": 160,
-     "apps": 4,
+     "apps": 5,
      "wins": 1,
      "w1": 0,
      "w2": 1,
@@ -22332,9 +22880,9 @@
        "counted": true
       }
      ],
-     "rank": 8,
-     "prev_rank": 7,
-     "prev_points": 150
+     "rank": 10,
+     "prev_rank": 8,
+     "prev_points": 160
     },
     {
      "name": "Tommygaming",
@@ -22361,9 +22909,9 @@
        "counted": true
       }
      ],
-     "rank": 9,
-     "prev_rank": 10,
-     "prev_points": 70
+     "rank": 11,
+     "prev_rank": 9,
+     "prev_points": 140
     },
     {
      "name": "PandaMane",
@@ -22384,42 +22932,13 @@
        "counted": true
       }
      ],
-     "rank": 10,
-     "prev_rank": 8,
+     "rank": 12,
+     "prev_rank": 10,
      "prev_points": 100
     },
     {
-     "name": "microways",
-     "points": 80,
-     "apps": 2,
-     "wins": 1,
-     "w1": 0,
-     "w2": 0,
-     "w3": 0,
-     "w4": 1,
-     "w5": 0,
-     "finalist": 1,
-     "history": [
-      {
-       "k": 42,
-       "result": "w4",
-       "points": 70,
-       "counted": true
-      },
-      {
-       "k": 43,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      }
-     ],
-     "rank": 11,
-     "prev_rank": 9,
-     "prev_points": 80
-    },
-    {
-     "name": "JakeAdjacent",
-     "points": 60,
+     "name": "Sterben",
+     "points": 50,
      "apps": 3,
      "wins": 1,
      "w1": 0,
@@ -22427,52 +22946,23 @@
      "w3": 0,
      "w4": 0,
      "w5": 1,
-     "finalist": 2,
-     "history": [
-      {
-       "k": 41,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      },
-      {
-       "k": 43,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      },
-      {
-       "k": 45,
-       "result": "w5",
-       "points": 40,
-       "counted": true
-      }
-     ],
-     "rank": 12,
-     "prev_rank": 11,
-     "prev_points": 60
-    },
-    {
-     "name": "Sterben",
-     "points": 40,
-     "apps": 2,
-     "wins": 1,
-     "w1": 0,
-     "w2": 0,
-     "w3": 0,
-     "w4": 0,
-     "w5": 1,
-     "finalist": 0,
+     "finalist": 1,
      "history": [
       {
        "k": 42,
        "result": "w5",
        "points": 40,
        "counted": true
+      },
+      {
+       "k": 47,
+       "result": "f",
+       "points": 10,
+       "counted": true
       }
      ],
      "rank": 13,
-     "prev_rank": 12,
+     "prev_rank": 13,
      "prev_points": 40
     },
     {
@@ -22501,13 +22991,13 @@
       }
      ],
      "rank": 14,
-     "prev_rank": 18,
-     "prev_points": 10
+     "prev_rank": 14,
+     "prev_points": 20
     },
     {
      "name": "brrryy",
      "points": 20,
-     "apps": 3,
+     "apps": 4,
      "wins": 0,
      "w1": 0,
      "w2": 0,
@@ -22530,7 +23020,36 @@
       }
      ],
      "rank": 15,
-     "prev_rank": 13,
+     "prev_rank": 15,
+     "prev_points": 20
+    },
+    {
+     "name": "Murrl",
+     "points": 20,
+     "apps": 3,
+     "wins": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 0,
+     "w4": 0,
+     "w5": 0,
+     "finalist": 2,
+     "history": [
+      {
+       "k": 41,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      },
+      {
+       "k": 44,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      }
+     ],
+     "rank": 16,
+     "prev_rank": 17,
      "prev_points": 20
     },
     {
@@ -22558,43 +23077,14 @@
        "counted": true
       }
      ],
-     "rank": 16,
-     "prev_rank": 20,
-     "prev_points": 10
-    },
-    {
-     "name": "Murrl",
-     "points": 20,
-     "apps": 2,
-     "wins": 0,
-     "w1": 0,
-     "w2": 0,
-     "w3": 0,
-     "w4": 0,
-     "w5": 0,
-     "finalist": 2,
-     "history": [
-      {
-       "k": 41,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      },
-      {
-       "k": 44,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      }
-     ],
      "rank": 17,
-     "prev_rank": 14,
+     "prev_rank": 16,
      "prev_points": 20
     },
     {
      "name": "Azalea",
      "points": 20,
-     "apps": 2,
+     "apps": 3,
      "wins": 0,
      "w1": 0,
      "w2": 0,
@@ -22617,8 +23107,60 @@
       }
      ],
      "rank": 18,
-     "prev_rank": 15,
+     "prev_rank": 18,
      "prev_points": 20
+    },
+    {
+     "name": "LKat",
+     "points": 20,
+     "apps": 2,
+     "wins": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 0,
+     "w4": 0,
+     "w5": 0,
+     "finalist": 2,
+     "history": [
+      {
+       "k": 45,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      },
+      {
+       "k": 47,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      }
+     ],
+     "rank": 19,
+     "prev_rank": 22,
+     "prev_points": 10
+    },
+    {
+     "name": "rtube",
+     "points": 10,
+     "apps": 1,
+     "wins": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 0,
+     "w4": 0,
+     "w5": 0,
+     "finalist": 1,
+     "history": [
+      {
+       "k": 47,
+       "result": "f",
+       "points": 10,
+       "counted": true
+      }
+     ],
+     "rank": 20,
+     "prev_rank": null,
+     "prev_points": null
     },
     {
      "name": "Noweki",
@@ -22639,8 +23181,8 @@
        "counted": true
       }
      ],
-     "rank": 19,
-     "prev_rank": 16,
+     "rank": 21,
+     "prev_rank": 19,
      "prev_points": 10
     },
     {
@@ -22662,14 +23204,14 @@
        "counted": true
       }
      ],
-     "rank": 20,
-     "prev_rank": 17,
+     "rank": 22,
+     "prev_rank": 20,
      "prev_points": 10
     },
     {
      "name": "PlusMicron",
      "points": 10,
-     "apps": 4,
+     "apps": 5,
      "wins": 0,
      "w1": 0,
      "w2": 0,
@@ -22685,30 +23227,7 @@
        "counted": true
       }
      ],
-     "rank": 21,
-     "prev_rank": 19,
-     "prev_points": 10
-    },
-    {
-     "name": "LKat",
-     "points": 10,
-     "apps": 1,
-     "wins": 0,
-     "w1": 0,
-     "w2": 0,
-     "w3": 0,
-     "w4": 0,
-     "w5": 0,
-     "finalist": 1,
-     "history": [
-      {
-       "k": 45,
-       "result": "f",
-       "points": 10,
-       "counted": true
-      }
-     ],
-     "rank": 22,
+     "rank": 23,
      "prev_rank": 21,
      "prev_points": 10
     }
