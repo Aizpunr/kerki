@@ -1,0 +1,351 @@
+{
+  "kerki": 48,
+  "header": "Kerki Comp #48 - Maps by ShyGirlyRaccoon, Tommygaming, OccasionallyAmazingGamer",
+  "rotation": [
+    "Kerki #48 - Return to Flow ",
+    "Kerki #48 - Blueming Gold",
+    "Kerki #48 - Fractured Pass"
+  ],
+  "warmup_round_keys": [],
+  "scoring_rounds_count": 15,
+  "winners": [
+    {
+      "rank": 1,
+      "sid": "76561199590715014",
+      "name": "Stick",
+      "won_scoring_round": 10,
+      "qualified_scoring_round": 9,
+      "map": "Kerki #48 - Return to Flow ",
+      "time": "36.714"
+    },
+    {
+      "rank": 2,
+      "sid": "76561198212710700",
+      "name": "Minkus",
+      "won_scoring_round": 12,
+      "qualified_scoring_round": 10,
+      "map": "Kerki #48 - Fractured Pass",
+      "time": "40.890"
+    },
+    {
+      "rank": 3,
+      "sid": "76561198160604987",
+      "name": "Noweki",
+      "won_scoring_round": 13,
+      "qualified_scoring_round": 11,
+      "map": "Kerki #48 - Return to Flow ",
+      "time": "36.701"
+    },
+    {
+      "rank": 4,
+      "sid": "76561198149636594",
+      "name": "Quickracer10",
+      "won_scoring_round": 14,
+      "qualified_scoring_round": 13,
+      "map": "Kerki #48 - Blueming Gold",
+      "time": "41.551"
+    },
+    {
+      "rank": 5,
+      "sid": "76561199027567424",
+      "name": "Hydro",
+      "won_scoring_round": 15,
+      "qualified_scoring_round": 13,
+      "map": "Kerki #48 - Fractured Pass",
+      "time": "40.450"
+    }
+  ],
+  "finalists": [
+    {
+      "rank": 1,
+      "sid": "76561199448462477",
+      "name": "microways",
+      "qualified_scoring_round": 10
+    },
+    {
+      "rank": 2,
+      "sid": "76561199082360966",
+      "name": "B_ES",
+      "qualified_scoring_round": 14
+    }
+  ],
+  "others": [
+    {
+      "rank": 1,
+      "sid": "76561199186342067",
+      "name": "PlusMicron",
+      "points": 941,
+      "rounds_played": 15,
+      "finishes": 14
+    },
+    {
+      "rank": 2,
+      "sid": "76561198056113005",
+      "name": "Six",
+      "points": 836,
+      "rounds_played": 15,
+      "finishes": 15
+    },
+    {
+      "rank": 3,
+      "sid": "76561199208124083",
+      "name": "rtube",
+      "points": 822,
+      "rounds_played": 15,
+      "finishes": 12
+    },
+    {
+      "rank": 4,
+      "sid": "76561198157436732",
+      "name": "variableferret",
+      "points": 807,
+      "rounds_played": 15,
+      "finishes": 14
+    },
+    {
+      "rank": 5,
+      "sid": "76561198091849339",
+      "name": "Hi Im Yolo",
+      "points": 787,
+      "rounds_played": 15,
+      "finishes": 12
+    },
+    {
+      "rank": 6,
+      "sid": "76561198027169155",
+      "name": "DeiRex",
+      "points": 734,
+      "rounds_played": 15,
+      "finishes": 13
+    },
+    {
+      "rank": 7,
+      "sid": "76561198126038296",
+      "name": "Noxitu",
+      "points": 683,
+      "rounds_played": 15,
+      "finishes": 13
+    },
+    {
+      "rank": 8,
+      "sid": "76561199129302746",
+      "name": "brrryy",
+      "points": 656,
+      "rounds_played": 15,
+      "finishes": 9
+    },
+    {
+      "rank": 9,
+      "sid": "76561198305054806",
+      "name": "wokonbike",
+      "points": 615,
+      "rounds_played": 15,
+      "finishes": 13
+    },
+    {
+      "rank": 10,
+      "sid": "76561197972890120",
+      "name": "aizpun",
+      "points": 612,
+      "rounds_played": 15,
+      "finishes": 14
+    },
+    {
+      "rank": 11,
+      "sid": "76561198846673916",
+      "name": "Matic_D",
+      "points": 609,
+      "rounds_played": 15,
+      "finishes": 13
+    },
+    {
+      "rank": 12,
+      "sid": "76561198287630337",
+      "name": "SuperHeavy",
+      "points": 585,
+      "rounds_played": 15,
+      "finishes": 15
+    },
+    {
+      "rank": 13,
+      "sid": "76561198758353504",
+      "name": "M4DSCOTSM4N",
+      "points": 489,
+      "rounds_played": 15,
+      "finishes": 12
+    },
+    {
+      "rank": 14,
+      "sid": "76561198010296962",
+      "name": "timesprout",
+      "points": 488,
+      "rounds_played": 15,
+      "finishes": 13
+    },
+    {
+      "rank": 15,
+      "sid": "76561198748988602",
+      "name": "BrickEdwards",
+      "points": 460,
+      "rounds_played": 15,
+      "finishes": 11
+    },
+    {
+      "rank": 16,
+      "sid": "76561198315900248",
+      "name": "Ruckooe",
+      "points": 420,
+      "rounds_played": 15,
+      "finishes": 11
+    },
+    {
+      "rank": 17,
+      "sid": "76561198027102099",
+      "name": "Fly8oy",
+      "points": 413,
+      "rounds_played": 15,
+      "finishes": 12
+    },
+    {
+      "rank": 18,
+      "sid": "76561197998425411",
+      "name": "Telumehtar",
+      "points": 349,
+      "rounds_played": 15,
+      "finishes": 10
+    },
+    {
+      "rank": 19,
+      "sid": "76561198364662649",
+      "name": "Heart-TGV",
+      "points": 345,
+      "rounds_played": 12,
+      "finishes": 9
+    },
+    {
+      "rank": 20,
+      "sid": "76561199194961353",
+      "name": "Hunter",
+      "points": 255,
+      "rounds_played": 9,
+      "finishes": 7
+    },
+    {
+      "rank": 21,
+      "sid": "76561198111674880",
+      "name": "a_random_tumbleweed",
+      "points": 174,
+      "rounds_played": 6,
+      "finishes": 5
+    },
+    {
+      "rank": 22,
+      "sid": "76561199004968999",
+      "name": "Q74",
+      "points": 171,
+      "rounds_played": 11,
+      "finishes": 5
+    },
+    {
+      "rank": 23,
+      "sid": "76561199017011713",
+      "name": "nesquick7",
+      "points": 156,
+      "rounds_played": 15,
+      "finishes": 5
+    },
+    {
+      "rank": 24,
+      "sid": "76561198017701700",
+      "name": "42Cliffside",
+      "points": 120,
+      "rounds_played": 15,
+      "finishes": 4
+    },
+    {
+      "rank": 25,
+      "sid": "76561198047403251",
+      "name": "St Nicholas",
+      "points": 79,
+      "rounds_played": 15,
+      "finishes": 2
+    },
+    {
+      "rank": 26,
+      "sid": "76561198300074200",
+      "name": "haasbroek97",
+      "points": 60,
+      "rounds_played": 15,
+      "finishes": 2
+    },
+    {
+      "rank": 27,
+      "sid": "76561198000574574",
+      "name": "Tomixcomics",
+      "points": 30,
+      "rounds_played": 9,
+      "finishes": 1
+    }
+  ],
+  "nuisance": [
+    {
+      "sid": "76561199187327002",
+      "name": "Tommygaming",
+      "points": 713,
+      "rounds_played": 12,
+      "finishes": 9
+    },
+    {
+      "sid": "76561198050792757",
+      "name": "justMaki",
+      "points": 560,
+      "rounds_played": 15,
+      "finishes": 4
+    },
+    {
+      "sid": "76561199032318188",
+      "name": "OccasionallyAmazingGamer",
+      "points": 292,
+      "rounds_played": 15,
+      "finishes": 6
+    }
+  ],
+  "excluded": [
+    {
+      "sid": "76561198357638671",
+      "name": "Murrl",
+      "points": 85,
+      "rounds_played": 3,
+      "finishes": 2
+    },
+    {
+      "sid": "76561199208264116",
+      "name": "astonerock83",
+      "points": 30,
+      "rounds_played": 3,
+      "finishes": 1
+    },
+    {
+      "sid": "76561198430273427",
+      "name": "Redstony",
+      "points": 225,
+      "rounds_played": 3,
+      "finishes": 3
+    },
+    {
+      "sid": "76561198254023533",
+      "name": "Neodonym",
+      "points": 30,
+      "rounds_played": 3,
+      "finishes": 1
+    },
+    {
+      "sid": "76561199589394762",
+      "name": "jofk2415",
+      "points": 44,
+      "rounds_played": 2,
+      "finishes": 1
+    }
+  ],
+  "points_system": "v3 top 22, host tail 30/0 (#48)"
+}

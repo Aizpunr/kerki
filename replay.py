@@ -35,6 +35,7 @@ FLAGS = {
     44: ["--no-warmup"],
     45: ["--no-warmup", "--exclude-maps", "Timed Variety P", "--skip-rounds", "7,8"],
     46: ["--no-warmup", "--drop-results", "30:76561198149636594"],
+    48: ["--no-warmup"],
 }
 
 # Cups with no livelog, read from the host's Top->Out results file instead

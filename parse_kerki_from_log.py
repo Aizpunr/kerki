@@ -11,7 +11,8 @@ Rules (kept aligned with project_kerki.md):
 - Aborted rounds (final LB has 0 finishers) are dropped.
 - Points v1 (<= #40): 1=100, 2=80, 3=70, 4-5=60, 6-9=50, 10-16=40, 17-24=35, 25+=30, DNF=0
 - Points v2 (#41-#45): 150 125 110 100 92 85 79 73 68 63 59 55 52 49 46 44 42 40 38 37 36 35, 22nd+=35, DNF=20
-- Points v3 (>= #46): same top 22, 23rd+=20, DNF=1
+- Points v3 (>= #46): same top 22, 23rd+=20, DNF=1. The tail is the host's setting:
+  TAIL_BY_CUP overrides it per cup (#48: 23rd+=30, DNF=0).
 - Finalist threshold: 750 points through #40, 1000 from #41 (capped; see POINTS_V1/V2).
   Mappers excluded from championship contention
   (they take points off the pool by occupying slots).
@@ -79,6 +80,16 @@ POINTS_V3 = {
     "cap_at_threshold": False,
 }
 
+# The tail (23rd finisher onward, and no finish) is the HOST's setting, not a
+# version: #46 paid 20 and 1, #47 paid 30 and 0 (host file), #48 paid 30 and 0.
+# The top 22 never moved. POINTS_V3 carries #46's tail; a later livelog cup
+# gets its own entry here once the tail has been read off the in-game board.
+# #48: read off Maki's VOD (Noxitu, Hunter and Heart on 30 after round 1;
+# aizpun confirmed 0 for no finish).
+TAIL_BY_CUP = {
+    48: (30, 0),
+}
+
 # Status changes at ROUND CHANGE, never mid-round (aizpun relaying Maki,
 # 2026-10-05): "the round you cross the threshold you become a finalist. Then
 # you need to start a new round and WIN to become a winner. You can't win
@@ -90,6 +101,10 @@ def points_system_for(kerki_id):
         return POINTS_V1
     if kerki_id < 46:
         return POINTS_V2
+    if kerki_id in TAIL_BY_CUP:
+        floor, dnf = TAIL_BY_CUP[kerki_id]
+        return dict(POINTS_V3, floor=floor, dnf=dnf,
+                    name=f"v3 top 22, host tail {floor}/{dnf} (#{kerki_id})")
     return POINTS_V3
 
 def points_for_pos(pos, system):
